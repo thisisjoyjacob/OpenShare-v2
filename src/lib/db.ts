@@ -81,6 +81,19 @@ export async function getTotalStorageBytes(env: Bindings): Promise<number> {
   return row?.total ?? 0;
 }
 
+export async function getStorageBytesByIP(
+  env: Bindings,
+  ipHash: string,
+): Promise<number> {
+  const row = await env.DB.prepare(
+    `select coalesce(sum(size_bytes), 0) as total
+       from files
+      where deleted_at is null
+        and upload_ip_hash = ?1`,
+  ).bind(ipHash).first<{ total: number }>();
+  return row?.total ?? 0;
+}
+
 export async function markDeleted(env: Bindings, id: string): Promise<void> {
   await env.DB.prepare(
     `update files set deleted_at = unixepoch() where id = ?1 and deleted_at is null`,

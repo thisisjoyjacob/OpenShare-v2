@@ -11,7 +11,8 @@ MAX_UPLOAD_BYTES = "524288000"
 DEFAULT_EXPIRY_SECONDS = "259200"     # 3 days
 MAX_EXPIRY_SECONDS = "1209600"        # 14 days
 DEFAULT_MAX_DOWNLOADS = "1"
-STORAGE_CEILING_BYTES = "536870912000" # 500 GB total bucket cap
+STORAGE_CEILING_BYTES = "536870912000"   # 500 GB total bucket cap
+PER_IP_STORAGE_CAP_BYTES = "5368709120"  # 5 GB per IP across all active uploads
 
 [[r2_buckets]]
 binding = "BUCKET"
@@ -28,7 +29,8 @@ binding = "ANALYTICS"
 dataset = "freeshare_events"
 
 [triggers]
-crons = ["*/5 * * * *"]
+# */5 - cleanup expired files; 0 3 * * * - daily D1 backup to R2 at 03:00 UTC
+crons = ["*/5 * * * *", "0 3 * * *"]
 
 [observability]
 enabled = true

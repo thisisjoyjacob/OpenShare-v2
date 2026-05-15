@@ -1,7 +1,7 @@
 import type { Context } from 'hono';
 import type { Bindings } from '../index';
 import { generateFileId, generateOwnerToken, sanitizeFilename } from '../lib/id';
-import { insertFile, getTotalStorageBytes } from '../lib/db';
+import { insertFile, getTotalStorageBytes, getStorageBytesByIP } from '../lib/db';
 import { classifyUA, isCurlClient } from '../lib/ua';
 import { hashIP, getClientIP } from '../lib/ip';
 import { hashPassword } from '../lib/crypto';
@@ -69,6 +69,19 @@ export async function handleUpload(c: Ctx): Promise<Response> {
   const used = await getTotalStorageBytes(c.env);
   if (used + size > ceiling) return fail(503, 'service capacity reached, try again later');
 
+  // Per-IP storage cap (skip for admin)
+  const ip = getClientIP(c.req.raw.headers);
+  const ipHashValue = await hashIP(ip, c.env.IP_HASH_SALT);
+  if (!isAdmin(c)) {
+    const perIpCap = parseInt(c.env.PER_IP_STORAGE_CAP_BYTES, 10);
+    if (Number.isFinite(perIpCap) && perIpCap > 0) {
+      const ipUsed = await getStorageBytesByIP(c.env, ipHashValue);
+      if (ipUsed + size > perIpCap) {
+        return fail(413, `your IP has reached its storage quota of ${perIpCap} bytes`);
+      }
+    }
+  }
+
   if (!c.req.raw.body) return fail(400, 'empty body');
 
   const id = generateFileId();
@@ -88,8 +101,6 @@ export async function handleUpload(c: Ctx): Promise<Response> {
     return fail(500, 'upload failed');
   }
 
-  const ip = getClientIP(headers);
-  const ipHashValue = await hashIP(ip, c.env.IP_HASH_SALT);
   const uaClass = classifyUA(ua);
 
   try {

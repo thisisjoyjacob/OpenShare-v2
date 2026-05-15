@@ -15,8 +15,10 @@ import {
   requireAdmin,
 } from './handlers/admin';
 import { runCleanup } from './cron/cleanup';
+import { runBackup } from './cron/backup';
 import { renderHomePage } from './web/home';
 import { renderTerms, renderPrivacy, renderDmca } from './web/legal';
+import { ROBOTS_TXT, FAVICON_SVG } from './web/static';
 
 export type Bindings = {
   BUCKET: R2Bucket;
@@ -30,11 +32,21 @@ export type Bindings = {
   MAX_EXPIRY_SECONDS: string;
   DEFAULT_MAX_DOWNLOADS: string;
   STORAGE_CEILING_BYTES: string;
+  PER_IP_STORAGE_CAP_BYTES: string;
   TURNSTILE_SITE_KEY?: string;
   TURNSTILE_SECRET_KEY?: string;
 };
 
 const app = new Hono<{ Bindings: Bindings }>();
+
+// Static endpoints
+app.get('/robots.txt', (c) => c.text(ROBOTS_TXT, 200, { 'Cache-Control': 'public, max-age=86400' }));
+app.get('/favicon.svg', (c) => new Response(FAVICON_SVG, {
+  headers: { 'Content-Type': 'image/svg+xml', 'Cache-Control': 'public, max-age=86400' },
+}));
+app.get('/favicon.ico', (c) => new Response(FAVICON_SVG, {
+  headers: { 'Content-Type': 'image/svg+xml', 'Cache-Control': 'public, max-age=86400' },
+}));
 
 app.get('/healthz', async (c) => {
   try {
@@ -87,6 +99,11 @@ export default {
   fetch: app.fetch,
   scheduled: async (event: ScheduledController, env: Bindings, ctx: ExecutionContext) => {
     console.log('cron tick', event.cron);
-    ctx.waitUntil(runCleanup(env).catch((err) => console.error('cleanup failed', err)));
+    // Daily backup runs once at 03:00 UTC; cleanup runs every 5 min.
+    if (event.cron === '0 3 * * *') {
+      ctx.waitUntil(runBackup(env).catch((err) => console.error('backup failed', err)));
+    } else {
+      ctx.waitUntil(runCleanup(env).catch((err) => console.error('cleanup failed', err)));
+    }
   },
 } satisfies ExportedHandler<Bindings>;
