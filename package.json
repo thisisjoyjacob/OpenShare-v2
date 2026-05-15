@@ -1,0 +1,24 @@
+{
+  "name": "freeshare",
+  "version": "0.0.1",
+  "private": true,
+  "description": "freeshare.biz — temporary file sharing on Cloudflare",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "db:create": "wrangler d1 create freeshare",
+    "db:migrate:local": "wrangler d1 migrations apply freeshare --local",
+    "db:migrate:remote": "wrangler d1 migrations apply freeshare --remote",
+    "tail": "wrangler tail"
+  },
+  "dependencies": {
+    "hono": "^4.6.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250101.0",
+    "typescript": "^5.5.0",
+    "wrangler": "^3.90.0"
+  }
+}
