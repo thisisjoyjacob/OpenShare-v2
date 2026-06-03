@@ -2,7 +2,7 @@
 // These exist to (a) satisfy CF/registrar AUP and (b) give DMCA agents a target.
 
 const LEGAL_CONTACT_EMAIL = 'abuse@freeshare.biz';
-const LEGAL_OPERATOR = 'freeshare.biz operator';
+const LEGAL_OPERATOR = 'Joy Jacob';
 const LEGAL_LAST_UPDATED = '2026-05-15';
 
 function wrap(title: string, body: string): string {
