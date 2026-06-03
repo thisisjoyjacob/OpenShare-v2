@@ -1,3 +1,4 @@
+<!-- /autoplan restore point: /c/Users/Lenovo1/.gstack/projects/OpenShare-v2/master-autoplan-restore-20260603-130337.md -->
 # Openshare v2 — `freeshare.biz`
 
 A Bashupload-style temporary file sharing service. Curl-friendly, web UI, public launch.
@@ -230,3 +231,184 @@ Scales linearly with stored GB. Egress free is the whole reason this works.
 - Public API tokens for programmatic use
 - Client-side E2E encryption
 - Internationalization
+
+---
+
+<!-- AUTONOMOUS DECISION LOG -->
+# /autoplan Review — freeshare.biz
+
+> Retrospective review: PLAN.md was already implemented (commits `b72c82f`, `6d8e139`).
+> Every finding below is grounded in the shipped code, with `file:line` citations.
+> Premises confirmed by operator: **all 4 accepted as-is** (P-C one-shot semantics and
+> P-D WAF-only rate limiting are documented as Known Limitations, not defects).
+
+## Decision Audit Trail
+
+| # | Phase | Decision | Principle | Rationale | Rejected alt |
+|---|-------|----------|-----------|-----------|--------------|
+| 1 | CEO | Accept Option A (500MB cap) | P6 | Workers body limit non-negotiable; keeps `curl -T` | Option B presigned (breaks one-liner) |
+| 2 | CEO | One-shot-burns-on-drop -> Known Limitation | operator | Operator accepted P-C as-is | Fix (decrement after stream) |
+| 3 | CEO | WAF-only rate limiting -> Known Limitation | operator | Operator accepted P-D as-is | In-code throttle |
+| 4 | CEO | Backup full-table-load -> defer to TODOS | P3 | Scaling concern, not launch-blocking; outside blast radius | Paginate now |
+| 5 | Eng | Fix Content-Disposition filename encoding | P5 | Real UX bug, 3-line fix, in blast radius | Leave (ships mangled names) |
+| 6 | Eng | Add index on `upload_ip_hash` | P2 | Per-upload full scan; 1-line migration, in blast radius | Leave (scan per upload) |
+| 7 | Eng | De-dupe client/server size limit (inject var) | P4 | DRY; two constants drift | Leave hardcoded |
+| 8 | Eng | Drop `sha256` column NOW (operator), re-add tracked in TODOS | P5 + operator | Always NULL, no consumer; honest schema. Removed from `migrations/0001_init.sql` (DB not yet deployed). | Compute it / leave NULL |
+| 9 | Eng | Add `@cloudflare/vitest-pool-workers` integration suite | P1 | Headline guarantee (atomic one-shot) untested; tests are cheapest lake | Stay unit-only |
+| 10 | Eng | `isReservedFilename` dead code + delete.ts stale comment -> TODOS | P5 | Trivial cleanup, not blocking | Wire it in |
+| 11 | Design | UI structure sound; add upload-cancel + copy aria-labels -> TODOS | P5 | Minor polish, not blocking | Full redesign (unwarranted) |
+
+## What already exists (sub-problem -> shipped code)
+
+| Sub-problem | Where it lives | Status |
+|---|---|---|
+| Streaming upload to R2 | `handlers/upload.ts` (`BUCKET.put(..., request.body)`) | OK, no buffering |
+| Atomic one-shot download | `lib/db.ts:claimDownload` (`UPDATE...RETURNING`) | OK, race-safe |
+| Password protect | `lib/crypto.ts` (PBKDF2) + `handlers/unlock.ts` (signed cookie) | OK |
+| Owner delete | `handlers/delete.ts` (`X-Owner-Token`, indexed) | OK |
+| Knobs (expiry/downloads/pw) | `lib/knobs.ts` | OK, validated |
+| TTL + cleanup | `cron/cleanup.ts` (5-min cron) | OK |
+| D1 backup | `cron/backup.ts` (daily, 30d retention) | OK (scaling caveat) |
+| Admin dashboard | `handlers/admin.ts` (cookie session + bearer) | OK |
+| Abuse reports | `handlers/report.ts` | OK (no in-code throttle) |
+| Web UI (drag-drop/progress/success) | `web/home.ts` | OK, self-contained |
+| Turnstile gate (browser only) | `lib/turnstile.ts` + `upload.ts:30` | OK |
+| Content negotiation (curl vs browser) | `lib/ua.ts` + per-handler | OK |
+
+## NOT in scope (deferred -> write to TODOS.md)
+
+- Backup pagination (currently `select * from <table>` into Worker memory -> OOM risk at scale)
+- Orphaned-R2 reconciliation (failed cron deletes leave objects not counted by the ceiling) -> add R2 lifecycle rule as backstop
+- Admin stats query optimization (per-request full aggregates)
+- `isReservedFilename` is dead code; `delete.ts:24-27` has a self-correcting comment to clean
+- Upload-cancel button; copy-button `aria-label`s
+- Re-evaluating Option B (presigned 10GB) — explicitly out per premise P-A
+
+## CEO Review (Strategy & Scope) — SELECTIVE EXPANSION
+
+**Dream-state delta.** CURRENT: a complete, honest Bashupload clone that ships today on
+~$11/mo with $0 egress. THIS PLAN leaves you one strong launch away from the 12-month
+ideal. The gap to ideal is not features — it is **confidence**: the correctness guarantee
+that defines the product (one download, exactly once) is unproven by tests, and abuse
+defense is one un-clicked dashboard toggle away from being absent. Closing that gap is
+the highest-leverage work, and it is cheap.
+
+**Error & Rescue Registry**
+
+| Error trigger | Code path | What the user sees | Rescued? |
+|---|---|---|---|
+| size > cap | `upload.ts:42` | 413 + message | yes |
+| no content-length | `upload.ts:39` | 411 | yes |
+| R2 put fails | `upload.ts:99` | 500 "upload failed" | yes, logged |
+| D1 insert fails after R2 put | `upload.ts:120` | 500 + R2 cleanup via `waitUntil` | yes, no orphan |
+| total ceiling hit | `upload.ts:70` | 503 capacity | yes |
+| per-IP cap hit | `upload.ts:79` | 413 quota | yes |
+| download after exhaustion | `db.ts:claimDownload` returns null | 404 | yes |
+| R2 missing after claim | `download.ts:56` | 410 | credit already burned (P-C) |
+| wrong password | `unlock.ts:42` | 401 | yes (no credit burned, gated first) |
+| analytics write fails | `upload.ts:133`, `download.ts:81` | nothing (swallowed) | yes — must not break uploads |
+
+**Failure Modes Registry**
+
+| Failure mode | Severity | Status |
+|---|---|---|
+| One-shot credit burned on mid-download disconnect | Med | Known Limitation (P-C, accepted) |
+| Unlimited password brute-force on `/unlock` | Med | Known Limitation (P-D, WAF-dependent) |
+| Abuse-report spam bloats D1 | Low-Med | Known Limitation (P-D) |
+| Backup OOMs on large tables | Med (future) | Deferred to TODOS |
+| Orphaned R2 not counted in ceiling | Low | Deferred (lifecycle backstop) |
+| `database_id` placeholder unfilled at deploy | High (one-time) | Documented in README deploy checklist |
+
+## Design Review (7 dimensions) — `web/home.ts` + landing/admin
+
+| Dimension | Score | Note |
+|---|---|---|
+| Information hierarchy | 9/10 | h1 -> tagline -> drop zone (primary) -> collapsed options (subtraction) -> curl secondary. Clean. |
+| Interaction states | 8/10 | idle/drag/file-selected/progress/success/error all present. Missing: upload-cancel for big files. |
+| Empty/edge states | 8/10 | not-found, locked, expired pages exist. 47-char filenames handled (`word-break`). |
+| AI-slop risk | 9/10 | No generic hero/card-grid slop. Monospace, restrained palette, intentional. |
+| Accessibility | 7/10 | Label-wrapped file input = keyboard-ok. Gap: copy buttons lack `aria-label`; no focus-visible styling. |
+| Responsive | 8/10 | Single-column, `max-width:560px`, viewport meta. Fine on mobile. |
+| Trust signals | 9/10 | Delete link surfaced with "keep this safe" warning; legal links in footer; honest size/expiry copy. |
+
+Verdict: genuinely good, intentional design. No structural fixes needed; minor polish -> TODOS.
+
+## Eng Review — Architecture
+
+```
+                 Hono app (src/index.ts)
+                         |
+   +---------+-----------+------------+----------+---------+
+   |         |           |            |          |         |
+ upload   download/    unlock      delete     report     admin
+   |       landing       |           |          |          |
+   |         |           |           |          |     (cookie/bearer
+   +----+----+-----+-----+-----+-----+----+-----+      session auth)
+        |          |           |          |
+     lib/db    lib/crypto   lib/knobs  lib/id/ip/ua
+        |          |
+   +----+----+  (PBKDF2 + HMAC, ADMIN_TOKEN reused as signing key)
+   |         |
+  D1        R2
+   ^         ^
+   +-- cron/cleanup (*/5)  -- cron/backup (0 3 * * *) --+
+```
+
+**Coupling note (explicit, not a fix):** `ADMIN_TOKEN` doubles as the HMAC signing key for
+both unlock cookies and admin sessions (`crypto.ts` via `unlock.ts:46`, `admin.ts:16`).
+Single server secret, so not a vulnerability — but rotating the admin token silently
+invalidates every outstanding unlock cookie. Acceptable for v1; note it.
+
+**Boring-by-default verdict:** stack spends innovation tokens wisely (Workers/R2/D1 are
+proven; the only "clever" bit is `UPDATE...RETURNING` for atomicity, which is correct).
+
+## Eng Review — Confirmed bugs (auto-decided to fix; in blast radius, < 1 file each)
+
+1. **Content-Disposition mangles filenames** — `download.ts:88`
+   `filename="${encodeURIComponent(name)}"` turns `my report.pdf` into `my%20report.pdf`
+   on the user's disk. Fix: emit raw (quote-escaped) `filename` plus
+   `filename*=UTF-8''<encoded>`. ~3 lines.
+2. **`upload_ip_hash` unindexed** — `getStorageBytesByIP` (`db.ts:84`) runs a `SUM` filtered
+   by `upload_ip_hash` on **every upload** with no supporting index -> full scan that grows
+   with the table. Add `create index idx_files_ip on files(upload_ip_hash) where deleted_at is null;`
+3. **Client/server size limit duplicated** — `home.ts:193` hardcodes `524288000`, separate
+   from `MAX_UPLOAD_BYTES`. Inject the server value into the template so they cannot drift.
+4. **`sha256` column is dead** — defined in migration, plan says "computed during stream",
+   never written. *(RESOLVED: dropped from `migrations/0001_init.sql` on operator call;
+   re-add tracked in TODOS.md "Future features".)*
+
+## Known Limitations (operator-accepted premises — documented, NOT fixed)
+
+- **P-C:** one-shot download decrements the credit at `download.ts:50` *before* the R2 body
+  is streamed. A client disconnect on a slow/large download consumes the only credit; the
+  file is then gone. Accepted per operator; matches Bashupload behavior.
+- **P-D:** no in-code rate limiting. `/unlock` accepts unlimited password attempts;
+  `/report` accepts unlimited submissions. Launch safety depends on Cloudflare WAF rules
+  being configured (README deploy checklist). Until then, the service is brute-forceable.
+
+## Completion Summary
+
+| Area | Result |
+|---|---|
+| Plan-vs-code divergences | 4 (sha256 dead, no chunked progress, bcrypt->PBKDF2, rate-limit deferred) |
+| Confirmed code bugs | 3 to fix + 1 taste (sha256) |
+| Test coverage | unit-only; 0 integration; **atomic one-shot untested** -> add `vitest-pool-workers` |
+| Design | sound, minor polish deferred |
+| Known limitations | 2 (operator-accepted) |
+| Deferred to TODOS | 5 |
+| Launch blockers | none in code beyond the user-side Cloudflare console checklist (README) |
+
+Test plan artifact: `~/.gstack/projects/OpenShare-v2/thisisjoyjacob-master-test-plan-20260603-131043.md`
+
+## GSTACK REVIEW REPORT
+
+| Review | Trigger | Why | Runs | Status | Findings |
+|--------|---------|-----|------|--------|----------|
+| CEO Review | `/autoplan` | Scope & strategy | 1 | clean | premises confirmed; 5 deferred |
+| Codex Review | `/codex review` | Independent 2nd opinion | 0 | unavailable | no OPENAI_API_KEY — single-reviewer mode |
+| Eng Review | `/autoplan` | Architecture & tests | 1 | findings | 3 bug fixes + 1 taste + critical test gap |
+| Design Review | `/autoplan` | UI/UX gaps | 1 | clean | sound; minor polish deferred |
+
+**VERDICT:** Reviewed. 3 confirmed bugs to fix, 1 taste call (sha256 column), 1 critical
+test gap (atomic one-shot untested). 2 operator-accepted known limitations. No code
+launch-blockers beyond the user-side Cloudflare console checklist in README.

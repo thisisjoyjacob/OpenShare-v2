@@ -7,7 +7,6 @@ create table files (
   original_name   text not null,
   size_bytes      integer not null,
   content_type    text,
-  sha256          text,
   password_hash   text,                                   -- PBKDF2-SHA256, nullable
   max_downloads   integer not null default 1,             -- 0 = unlimited
   downloads_used  integer not null default 0,
@@ -25,6 +24,11 @@ create index idx_files_expires_active
 
 create index idx_files_owner_token
   on files (owner_token);
+
+-- Per-IP storage cap sums size_bytes filtered by upload_ip_hash on every upload.
+create index idx_files_ip_active
+  on files (upload_ip_hash)
+  where deleted_at is null;
 
 create table abuse_reports (
   id                text primary key,

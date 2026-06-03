@@ -1,7 +1,14 @@
 // Self-contained homepage: drag-drop UI + XHR PUT upload + success state.
 // Served by the Worker itself, so no Pages deployment needed.
 
-export function renderHomePage(baseUrl: string, turnstileSiteKey: string | undefined): string {
+export function renderHomePage(
+  baseUrl: string,
+  turnstileSiteKey: string | undefined,
+  maxBytes: number,
+): string {
+  // Single source of truth for the size limit: derived from the server's
+  // MAX_UPLOAD_BYTES so the client check can never drift from the real cap.
+  const maxMb = Math.floor(maxBytes / (1024 * 1024));
   const turnstileScript = turnstileSiteKey
     ? '<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>'
     : '';
@@ -14,7 +21,7 @@ export function renderHomePage(baseUrl: string, turnstileSiteKey: string | undef
 <meta charset="utf-8">
 <title>freeshare — temporary file sharing</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Temporary file sharing. Curl-friendly. Up to 500MB. Auto-expires in 3 days. Free.">
+<meta name="description" content="Temporary file sharing. Curl-friendly. Up to ${maxMb}MB. Auto-expires in 3 days. Free.">
 <meta property="og:title" content="freeshare">
 <meta property="og:description" content="Curl-friendly temporary file sharing.">
 <style>
@@ -70,7 +77,7 @@ ${turnstileScript}
 <main>
   <header>
     <h1>freeshare</h1>
-    <p>temporary file sharing · up to 500MB · expires in 3 days · one-shot download by default</p>
+    <p>temporary file sharing · up to ${maxMb}MB · expires in 3 days · one-shot download by default</p>
   </header>
 
   <form id="uploadForm" onsubmit="return false">
@@ -188,10 +195,12 @@ ${turnstileScript}
     return (n/1073741824).toFixed(2)+' GB';
   }
 
+  var MAX_BYTES = ${maxBytes};
+  var MAX_MB = ${maxMb};
   function selectFile(file){
     if(!file)return;
-    if(file.size > 524288000){
-      showError('file exceeds 500MB limit');
+    if(file.size > MAX_BYTES){
+      showError('file exceeds ' + MAX_MB + 'MB limit');
       fileInput.value='';
       return;
     }

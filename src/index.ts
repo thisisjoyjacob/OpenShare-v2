@@ -68,7 +68,7 @@ app.get('/', (c) => {
       { 'Content-Type': 'text/plain; charset=utf-8' },
     );
   }
-  return c.html(renderHomePage(c.env.BASE_URL, c.env.TURNSTILE_SITE_KEY));
+  return c.html(renderHomePage(c.env.BASE_URL, c.env.TURNSTILE_SITE_KEY, parseInt(c.env.MAX_UPLOAD_BYTES, 10)));
 });
 
 // ---- Legal pages ----

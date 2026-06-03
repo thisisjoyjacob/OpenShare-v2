@@ -83,9 +83,13 @@ export async function handleDownload(c: Ctx): Promise<Response> {
   const headers = new Headers();
   headers.set('Content-Type', claim.content_type ?? 'application/octet-stream');
   headers.set('Content-Length', String(claim.size_bytes));
+  // RFC 6266: ASCII-safe quoted `filename` for legacy clients + RFC 5987
+  // `filename*` for the real UTF-8 name. encodeURIComponent inside a quoted
+  // filename mangles spaces (-> %20) on disk, so it must only be used in filename*.
+  const asciiName = claim.original_name.replace(/["\\\x00-\x1f\x7f]/g, '_');
   headers.set(
     'Content-Disposition',
-    `attachment; filename="${encodeURIComponent(claim.original_name)}"`,
+    `attachment; filename="${asciiName}"; filename*=UTF-8''${encodeURIComponent(claim.original_name)}`,
   );
   headers.set('Cache-Control', 'no-store');
   return new Response(obj.body, { status: 200, headers });
