@@ -36,6 +36,11 @@ Deferred items from /autoplan review (2026-06-03, commit 6d8e139). Not launch-bl
 - [ ] De-duplicate the 500MB limit: inject `MAX_UPLOAD_BYTES` into `web/home.ts` template.
 
 ## Tests (highest leverage — see test plan artifact)
-- [ ] Add `@cloudflare/vitest-pool-workers`; integration-test the atomic one-shot decrement,
-      upload/download lifecycle, password gate, owner delete, and the cleanup cron.
+- [x] Added `@cloudflare/vitest-pool-workers` (2026-06-03). Integration suite covers:
+      atomic one-shot decrement (DB-layer concurrency), upload/download lifecycle,
+      411 on no content-length, password gate (no credit burned), owner delete,
+      knob validation, and the cleanup cron (R2+D1, expired + exhausted).
+      48 unit + 8 integration = 56 tests passing.
       Artifact: `~/.gstack/projects/OpenShare-v2/thisisjoyjacob-master-test-plan-20260603-131043.md`
+- [ ] Remaining test gaps (lower priority): admin auth/force-delete handlers,
+      per-IP + total storage caps end-to-end, backup cron dump shape, R2-missing-after-claim (410).

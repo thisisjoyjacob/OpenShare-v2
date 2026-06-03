@@ -392,7 +392,7 @@ proven; the only "clever" bit is `UPDATE...RETURNING` for atomicity, which is co
 |---|---|
 | Plan-vs-code divergences | 4 (sha256 dead, no chunked progress, bcrypt->PBKDF2, rate-limit deferred) |
 | Confirmed code bugs | 3 to fix + 1 taste (sha256) |
-| Test coverage | unit-only; 0 integration; **atomic one-shot untested** -> add `vitest-pool-workers` |
+| Test coverage | 48 unit + 8 integration (`vitest-pool-workers`); atomic one-shot, lifecycle, password gate, owner delete, cleanup cron now covered |
 | Design | sound, minor polish deferred |
 | Known limitations | 2 (operator-accepted) |
 | Deferred to TODOS | 5 |
