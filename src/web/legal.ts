@@ -73,7 +73,7 @@ export function renderPrivacy(): string {
 <ul>
   <li><strong>The file you upload.</strong> Stored encrypted at rest on Cloudflare R2 until expiration or one-shot download.</li>
   <li><strong>File metadata:</strong> original filename, content type, size, expiry, download count.</li>
-  <li><strong>A 64-bit hash of your IP address</strong> (salted, daily-rotated), used for rate limiting and abuse mitigation. We do not store raw IP addresses.</li>
+  <li><strong>A 64-bit hash of your IP address</strong> (salted with a secret key), used for rate limiting and abuse mitigation. We do not store raw IP addresses.</li>
   <li><strong>User-Agent class</strong> (curl / browser / other) for usage analytics.</li>
   <li>If you set a password, only its PBKDF2 hash is stored.</li>
 </ul>
