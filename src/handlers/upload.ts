@@ -11,7 +11,6 @@ import {
   parseMaxDownloads,
   getHeaderOrQuery,
 } from '../lib/knobs';
-import { verifyTurnstile } from '../lib/turnstile';
 
 type Ctx = Context<{ Bindings: Bindings }>;
 
@@ -25,14 +24,10 @@ export async function handleUpload(c: Ctx): Promise<Response> {
   const fail = (status: 400 | 401 | 411 | 413 | 500 | 503, msg: string) =>
     curl ? c.text(`${msg}\n`, status) : c.json({ error: msg }, status);
 
-  // Turnstile is required for browser uploads if configured.
-  // Curl users skip it (no captcha). Admins skip it.
-  if (!curl && !isAdmin(c) && c.env.TURNSTILE_SECRET_KEY) {
-    const tsToken = c.req.header('X-Turnstile-Token');
-    if (!tsToken) return fail(401, 'captcha required');
-    const ok = await verifyTurnstile(tsToken, c.env.TURNSTILE_SECRET_KEY, getClientIP(c.req.raw.headers));
-    if (!ok) return fail(401, 'captcha verification failed');
-  }
+  // Captcha (Turnstile) disabled for now — enforcement removed so uploads
+  // never require a token regardless of TURNSTILE_SECRET_KEY being set.
+  // To re-enable, restore this block (and ensure TURNSTILE_SITE_KEY is wired
+  // to the home page so the widget actually renders).
 
   const maxBytes = parseInt(c.env.MAX_UPLOAD_BYTES, 10);
   const contentLengthStr = c.req.header('content-length');
