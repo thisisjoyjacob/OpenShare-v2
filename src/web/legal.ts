@@ -4,8 +4,8 @@
 
 import { THEME_CSS, FONT_LINKS } from './theme';
 
-const LEGAL_CONTACT_EMAIL = 'abuse@freeshare.biz';
-const LEGAL_OPERATOR = 'Joy Jacob';
+const LEGAL_CONTACT_EMAIL = 'support@dhumketu.space';
+const LEGAL_OPERATOR = 'Dhumketu Ai Labs';
 const LEGAL_LAST_UPDATED = '2026-05-15';
 
 function wrap(title: string, body: string): string {
