@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { parseExpirySeconds, parseMaxDownloads, KnobError } from '../src/lib/knobs';
 
-const DEFAULT = 259200; // 3d
+const DEFAULT = 86400; // 1d
 const MAX = 1209600;    // 14d
 
 describe('parseExpirySeconds', () => {

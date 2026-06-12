@@ -1,5 +1,8 @@
 // Self-contained homepage: drag-drop UI + XHR PUT upload + success state.
 // Served by the Worker itself, so no Pages deployment needed.
+// Styling follows DESIGN.md via the shared theme (src/web/theme.ts).
+
+import { THEME_CSS, FONT_LINKS } from './theme';
 
 export function renderHomePage(
   baseUrl: string,
@@ -21,63 +24,59 @@ export function renderHomePage(
 <meta charset="utf-8">
 <title>freeshare — temporary file sharing</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Temporary file sharing. Curl-friendly. Up to ${maxMb}MB. Auto-expires in 3 days. Free.">
+<meta name="description" content="Temporary file sharing. Curl-friendly. Up to ${maxMb}MB. Auto-expires in 1 day. Free.">
 <meta property="og:title" content="freeshare">
 <meta property="og:description" content="Curl-friendly temporary file sharing.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+${FONT_LINKS}
 <style>
-:root{--ink:#1a1a1a;--mute:#6b7280;--bg:#fff;--accent:#0066cc;--accent-hover:#0052a3;--card:#f7f7f8;--border:#e5e7eb;--success:#0a8a2c;--danger:#c81e1e}
-*{box-sizing:border-box}
-body{margin:0;font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--bg)}
-main{max-width:560px;margin:48px auto;padding:0 20px}
-header{margin-bottom:24px}
-header h1{font-size:28px;margin:0 0 4px;letter-spacing:-0.5px}
-header p{margin:0;color:var(--mute);font-size:14px}
-.drop{border:2px dashed var(--border);border-radius:10px;padding:36px 20px;text-align:center;cursor:pointer;background:var(--card);transition:border-color .15s,background .15s}
-.drop:hover,.drop.drag{border-color:var(--accent);background:#eff6ff}
-.drop p{margin:0;color:var(--mute);font-size:14px}
-.drop p.big{font-size:16px;color:var(--ink);margin-bottom:4px}
+${THEME_CSS}
+main{max-width:560px;margin:56px auto;padding:0 20px}
+header{margin-bottom:28px}
+header h1{font-family:var(--mono);font-weight:800;font-size:34px;margin:0 0 8px;letter-spacing:-1.5px}
+header p{margin:0;color:var(--muted);font-size:13px;font-family:var(--mono)}
+.drop{display:block;border:2px dashed var(--border);border-radius:var(--radius);padding:38px 20px;text-align:center;cursor:pointer;background:var(--surface);transition:border-color .15s,background .15s}
+.drop:hover,.drop.drag{border-color:var(--accent);background:var(--surface-2)}
+.drop p{margin:0;color:var(--muted);font-size:13px}
+.drop p.big{font-family:var(--mono);font-weight:700;font-size:16px;color:var(--ink);margin-bottom:4px}
 .drop input[type=file]{display:none}
-.file-info{display:flex;justify-content:space-between;align-items:center;background:var(--card);border-radius:8px;padding:10px 14px;margin-top:12px;font-size:14px}
-.file-info .name{font-weight:500;word-break:break-all;max-width:75%}
-.file-info .size{color:var(--mute);font-size:13px;white-space:nowrap}
+.file-info{display:flex;justify-content:space-between;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:10px 14px;margin-top:12px;font-size:14px}
+.file-info .name{font-family:var(--mono);font-weight:500;word-break:break-all;max-width:75%}
+.file-info .size{color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .options{margin-top:16px}
-.options summary{cursor:pointer;color:var(--mute);font-size:13px;user-select:none}
+.options summary{cursor:pointer;color:var(--muted);font-size:12px;font-family:var(--mono);text-transform:uppercase;letter-spacing:1px;user-select:none}
 .options summary:hover{color:var(--ink)}
-.options-body{margin-top:12px;display:grid;gap:10px}
-.options-body label{display:block;font-size:13px;color:var(--mute);margin-bottom:4px}
-.options-body select,.options-body input[type=number],.options-body input[type=password]{width:100%;padding:8px 10px;border:1px solid var(--border);border-radius:6px;font-size:14px;background:#fff}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:11px 22px;border-radius:6px;text-decoration:none;font-weight:500;border:none;cursor:pointer;font-size:15px;width:100%;margin-top:16px}
-.btn:hover:not(:disabled){background:var(--accent-hover)}
-.btn:disabled{background:#9ca3af;cursor:not-allowed}
-.progress{display:none;margin-top:16px}
+.options-body{margin-top:14px;display:grid;gap:12px}
+.options-body label{display:block;font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin-bottom:5px}
+.btn{width:100%;margin-top:18px;padding:12px 22px;font-size:15px}
+.progress{display:none;margin-top:18px}
 .progress.show{display:block}
-.progress-bar{height:6px;background:var(--card);border-radius:3px;overflow:hidden}
-.progress-bar-fill{height:100%;background:var(--accent);transition:width .2s}
-.progress-text{margin-top:6px;color:var(--mute);font-size:13px;text-align:center}
-.success{display:none;margin-top:24px;padding:18px;background:var(--card);border-radius:8px}
+.asciibar{font-family:var(--mono);font-size:15px;letter-spacing:1px;line-height:1.2;word-break:break-all}
+.asciibar .done{color:var(--accent)}
+.asciibar .todo{color:var(--border)}
+.progress-text{margin-top:8px;color:var(--muted);font-family:var(--mono);font-size:12px;font-variant-numeric:tabular-nums}
+.success{display:none;margin-top:24px}
 .success.show{display:block}
-.success h2{margin:0 0 12px;font-size:16px;color:var(--success)}
-.success .field{margin-bottom:12px}
-.success .field label{display:block;font-size:12px;color:var(--mute);margin-bottom:4px}
+.success h2{margin:0 0 16px;font-family:var(--mono);font-size:15px;color:var(--success);display:flex;align-items:center;gap:8px}
+.success .field{margin-bottom:14px}
+.success .field label{display:block;font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin-bottom:5px}
 .success .field-row{display:flex;gap:6px}
-.success input[readonly]{flex:1;padding:8px 10px;border:1px solid var(--border);border-radius:5px;font:13px ui-monospace,SF Mono,monospace;background:#fff;min-width:0}
-.success .copy{padding:8px 12px;border:1px solid var(--border);background:#fff;border-radius:5px;cursor:pointer;font-size:13px}
-.success .copy:hover{background:var(--card)}
-.success .copy.copied{background:var(--success);color:#fff;border-color:var(--success)}
-.error{display:none;margin-top:16px;padding:12px 14px;background:#fef2f2;color:var(--danger);border-radius:6px;font-size:14px;border:1px solid #fecaca}
+.success input[readonly]{flex:1;min-width:0}
+.success .copy{font-family:var(--mono);font-size:12px;padding:0 14px;border:1px solid var(--border);background:var(--bg);color:var(--ink);border-radius:var(--radius);cursor:pointer;white-space:nowrap}
+.success .copy:hover{border-color:var(--accent)}
+.success .copy.copied{background:var(--success);color:var(--accent-ink);border-color:var(--success)}
+.error{display:none;margin-top:16px;padding:11px 14px;border-radius:var(--radius);font-size:14px;color:var(--error);border:1px solid color-mix(in srgb,var(--error) 40%,transparent);background:color-mix(in srgb,var(--error) 12%,transparent)}
 .error.show{display:block}
-.curl-info{margin-top:32px;padding:16px;background:var(--card);border-radius:8px;font-size:13px;color:var(--mute)}
-.curl-info code{display:block;background:#fff;padding:10px 12px;border-radius:5px;font:13px ui-monospace,SF Mono,monospace;color:var(--ink);margin-top:8px;overflow-x:auto;white-space:nowrap}
-footer{margin-top:48px;text-align:center;color:var(--mute);font-size:12px}
-footer a{color:var(--mute);margin:0 8px}
+.curl-info{margin-top:32px;padding:16px;background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:var(--radius);font-size:13px;color:var(--muted);font-family:var(--mono)}
+.curl-info code{display:block;background:var(--bg);padding:10px 12px;border-radius:var(--radius);color:var(--ink);margin-top:8px;overflow-x:auto;white-space:nowrap}
 </style>
 ${turnstileScript}
 </head>
 <body>
 <main>
   <header>
-    <h1>freeshare</h1>
-    <p>temporary file sharing · up to ${maxMb}MB · expires in 3 days · one-shot download by default</p>
+    <h1 class="brand">freeshare<span class="cur">▋</span></h1>
+    <p>temporary file sharing · up to ${maxMb}MB · <span class="expire-pill">expires in 1 day</span> · one-shot download by default</p>
   </header>
 
   <form id="uploadForm" onsubmit="return false">
@@ -98,8 +97,8 @@ ${turnstileScript}
           <label for="expires">expires after</label>
           <select id="expires">
             <option value="1h">1 hour</option>
-            <option value="24h">24 hours</option>
-            <option value="3d" selected>3 days (default)</option>
+            <option value="24h" selected>1 day (default)</option>
+            <option value="3d">3 days</option>
             <option value="7d">7 days</option>
             <option value="14d">14 days (max)</option>
           </select>
@@ -126,14 +125,14 @@ ${turnstileScript}
   </form>
 
   <div class="progress" id="progress">
-    <div class="progress-bar"><div class="progress-bar-fill" id="progressFill" style="width:0%"></div></div>
+    <div class="asciibar" id="progressBar"></div>
     <div class="progress-text" id="progressText">uploading…</div>
   </div>
 
   <div class="error" id="error"></div>
 
   <div class="success" id="success">
-    <h2>uploaded ✓</h2>
+    <h2><span class="mono">✓</span> uploaded — live for 24h</h2>
     <div class="field">
       <label>share link</label>
       <div class="field-row">
@@ -179,7 +178,7 @@ ${turnstileScript}
   var fileSize = document.getElementById('fileSize');
   var uploadBtn = document.getElementById('uploadBtn');
   var progress = document.getElementById('progress');
-  var progressFill = document.getElementById('progressFill');
+  var progressBar = document.getElementById('progressBar');
   var progressText = document.getElementById('progressText');
   var errorBox = document.getElementById('error');
   var success = document.getElementById('success');
@@ -187,6 +186,15 @@ ${turnstileScript}
   var turnstileToken = null;
 
   window.onTurnstile = function(t){ turnstileToken = t; };
+
+  // ASCII progress bar — renders the upload like a terminal job: [████░░░░] 60%
+  var BAR_WIDTH = 24;
+  function renderBar(pct){
+    var filled = Math.max(0, Math.min(BAR_WIDTH, Math.round(pct / 100 * BAR_WIDTH)));
+    var done = new Array(filled + 1).join('█');
+    var todo = new Array(BAR_WIDTH - filled + 1).join('░');
+    progressBar.innerHTML = '<span class="done">' + done + '</span><span class="todo">' + todo + '</span> ' + Math.round(pct) + '%';
+  }
 
   function fmtBytes(n){
     if(n<1024)return n+' B';
@@ -239,14 +247,15 @@ ${turnstileScript}
     }
     uploadBtn.disabled = true;
     progress.classList.add('show');
+    renderBar(0);
     errorBox.classList.remove('show');
 
     var xhr = new XMLHttpRequest();
     xhr.upload.onprogress = function(e){
       if(!e.lengthComputable) return;
       var pct = (e.loaded / e.total) * 100;
-      progressFill.style.width = pct.toFixed(1) + '%';
-      progressText.textContent = 'uploading ' + pct.toFixed(0) + '%';
+      renderBar(pct);
+      progressText.textContent = 'uploading ' + fmtBytes(e.loaded) + ' / ' + fmtBytes(e.total);
     };
     xhr.onload = function(){
       if(xhr.status >= 200 && xhr.status < 300){
@@ -279,7 +288,7 @@ ${turnstileScript}
   function resetUI(){
     uploadBtn.disabled = false;
     progress.classList.remove('show');
-    progressFill.style.width = '0%';
+    renderBar(0);
   }
 
   function showSuccess(data){

@@ -7,7 +7,7 @@ $ curl https://freeshare.biz -T report.pdf
 https://freeshare.biz/aB3kZ9pXq2Lm
 ```
 
-- **500 MB** per file, default expiry **3 days** (max 14d)
+- **500 MB** per file, default expiry **1 day** (max 14d)
 - **One-shot download** by default; configurable up to 1000
 - **Password protection**, **custom expiry**, **owner delete** — all optional
 - **Public** at `freeshare.biz`. No accounts.

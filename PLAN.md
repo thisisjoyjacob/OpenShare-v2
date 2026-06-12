@@ -7,7 +7,7 @@ A Bashupload-style temporary file sharing service. Curl-friendly, web UI, public
 
 - `curl https://freeshare.biz -T file.zip` returns a shareable URL (one-liner UX is sacred)
 - Drag-drop web UI as the primary discovery surface
-- Files auto-expire (default 3 days, max 14)
+- Files auto-expire (default 1 day, max 14)
 - One-shot download by default; password, custom expiry, multi-download as optional knobs
 - Public service — must handle abuse, must comply with hosting/CSAM rules
 - Run entirely on Cloudflare. Zero servers.

@@ -1,5 +1,8 @@
 // Lightweight legal pages. Adjust the placeholder addresses/dates before launch.
 // These exist to (a) satisfy CF/registrar AUP and (b) give DMCA agents a target.
+// Styling follows DESIGN.md via the shared theme (src/web/theme.ts).
+
+import { THEME_CSS, FONT_LINKS } from './theme';
 
 const LEGAL_CONTACT_EMAIL = 'abuse@freeshare.biz';
 const LEGAL_OPERATOR = 'Joy Jacob';
@@ -9,16 +12,19 @@ function wrap(title: string, body: string): string {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <title>${title} · freeshare</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+${FONT_LINKS}
 <style>
-body{margin:0;font:15px/1.65 -apple-system,system-ui,sans-serif;color:#1a1a1a;background:#fff}
+${THEME_CSS}
 main{max-width:680px;margin:48px auto;padding:0 20px}
-h1{font-size:26px;margin:0 0 8px}
-h2{font-size:17px;margin:28px 0 8px}
-p,li{color:#374151}
-ul{padding-left:22px}
-a{color:#0066cc}
-footer{margin-top:48px;color:#6b7280;font-size:13px}
-.updated{color:#6b7280;font-size:13px;margin-bottom:24px}
+h1{font-family:var(--mono);font-weight:800;font-size:26px;letter-spacing:-1px;margin:0 0 8px}
+h2{font-family:var(--mono);font-weight:700;font-size:16px;letter-spacing:-0.3px;margin:30px 0 8px}
+p,li{color:var(--ink)}
+ul,ol{padding-left:22px}
+li{margin:4px 0}
+.updated{color:var(--muted);font-family:var(--mono);font-size:13px;margin-bottom:24px}
+footer{text-align:left}
+footer a{margin:0}
 </style></head><body><main>${body}
 <footer><a href="/">← freeshare.biz</a></footer>
 </main></body></html>`;
@@ -30,7 +36,7 @@ export function renderTerms(): string {
 <p class="updated">Last updated: ${LEGAL_LAST_UPDATED}</p>
 
 <h2>1. Service</h2>
-<p>freeshare.biz (the "Service") is a temporary file sharing service operated by ${LEGAL_OPERATOR}. Files are stored for a limited time (default 3 days, configurable up to 14 days) and are automatically deleted upon expiration.</p>
+<p>freeshare.biz (the "Service") is a temporary file sharing service operated by ${LEGAL_OPERATOR}. Files are stored for a limited time (default 1 day, configurable up to 14 days) and are automatically deleted upon expiration.</p>
 
 <h2>2. Acceptable use</h2>
 <p>You may not upload, share, or facilitate the distribution of:</p>
@@ -117,7 +123,7 @@ export function renderDmca(): string {
 <p>Reports made via the in-app abuse-report button are also reviewed.</p>
 
 <h2>Response time</h2>
-<p>Valid takedown requests are typically actioned within 24 hours. Note that files auto-expire within 3 days by default, so most reported content is removed by expiry before manual action is needed.</p>
+<p>Valid takedown requests are typically actioned within 24 hours. Note that files auto-expire within 1 day by default, so most reported content is removed by expiry before manual action is needed.</p>
 
 <h2>Counter-notice</h2>
 <p>If you believe a file was removed in error, you may submit a counter-notice to the same email with the same information.</p>
