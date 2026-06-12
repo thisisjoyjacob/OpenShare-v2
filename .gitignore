@@ -12,3 +12,5 @@ Thumbs.db
 .vscode/
 .idea/
 .claude/
+# Added by code-review-graph
+.code-review-graph/

@@ -21,7 +21,7 @@ bucket_name = "freeshare-files"
 [[d1_databases]]
 binding = "DB"
 database_name = "freeshare"
-database_id = "REPLACE_WITH_ID_FROM_WRANGLER_D1_CREATE"
+database_id = "f24b9ad5-6b48-46d9-b889-1082492e752e"
 migrations_dir = "migrations"
 
 [[analytics_engine_datasets]]

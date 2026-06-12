@@ -1,0 +1,6549 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "mcp.json",
+      "file_type": "code",
+      "source_file": ".cursor/mcp.json",
+      "source_location": "L1",
+      "metadata": {
+        "mcp_kind": "mcp_config_file"
+      },
+      "id": "cursor_mcp",
+      "community": 15,
+      "norm_label": "mcp.json"
+    },
+    {
+      "label": "code-review-graph",
+      "file_type": "code",
+      "source_file": ".cursor/mcp.json",
+      "source_location": "L1",
+      "metadata": {
+        "mcp_kind": "mcp_server"
+      },
+      "id": "cursor_mcp_mcp_server_code_review_graph",
+      "community": 15,
+      "norm_label": "code-review-graph"
+    },
+    {
+      "label": "code-review-graph",
+      "file_type": "code",
+      "source_file": ".cursor/mcp.json",
+      "source_location": "L1",
+      "metadata": {
+        "mcp_kind": "mcp_command"
+      },
+      "id": "cursor_mcp_json_mcp_command_code_review_graph",
+      "community": 15,
+      "norm_label": "code-review-graph"
+    },
+    {
+      "label": ".mcp.json",
+      "file_type": "code",
+      "source_file": ".mcp.json",
+      "source_location": "L1",
+      "metadata": {
+        "mcp_kind": "mcp_config_file"
+      },
+      "id": "mcp",
+      "community": 16,
+      "norm_label": ".mcp.json"
+    },
+    {
+      "label": "code-review-graph",
+      "file_type": "code",
+      "source_file": ".mcp.json",
+      "source_location": "L1",
+      "metadata": {
+        "mcp_kind": "mcp_server"
+      },
+      "id": "mcp_mcp_server_code_review_graph",
+      "community": 16,
+      "norm_label": "code-review-graph"
+    },
+    {
+      "label": "code-review-graph",
+      "file_type": "code",
+      "source_file": ".mcp.json",
+      "source_location": "L1",
+      "metadata": {
+        "mcp_kind": "mcp_command"
+      },
+      "id": "mcp_json_mcp_command_code_review_graph",
+      "community": 16,
+      "norm_label": "code-review-graph"
+    },
+    {
+      "label": ".opencode.json",
+      "file_type": "code",
+      "source_file": ".opencode.json",
+      "source_location": "L1",
+      "id": "opencode",
+      "community": 11,
+      "norm_label": ".opencode.json"
+    },
+    {
+      "label": "mcpServers",
+      "file_type": "code",
+      "source_file": ".opencode.json",
+      "source_location": "L2",
+      "id": "opencode_mcpservers",
+      "community": 11,
+      "norm_label": "mcpservers"
+    },
+    {
+      "label": "code-review-graph",
+      "file_type": "code",
+      "source_file": ".opencode.json",
+      "source_location": "L3",
+      "id": "opencode_mcpservers_code_review_graph",
+      "community": 11,
+      "norm_label": "code-review-graph"
+    },
+    {
+      "label": "command",
+      "file_type": "code",
+      "source_file": ".opencode.json",
+      "source_location": "L4",
+      "id": "opencode_code_review_graph_command",
+      "community": 11,
+      "norm_label": "command"
+    },
+    {
+      "label": "args",
+      "file_type": "code",
+      "source_file": ".opencode.json",
+      "source_location": "L5",
+      "id": "opencode_code_review_graph_args",
+      "community": 11,
+      "norm_label": "args"
+    },
+    {
+      "label": "type",
+      "file_type": "code",
+      "source_file": ".opencode.json",
+      "source_location": "L8",
+      "id": "opencode_code_review_graph_type",
+      "community": 11,
+      "norm_label": "type"
+    },
+    {
+      "label": "env",
+      "file_type": "code",
+      "source_file": ".opencode.json",
+      "source_location": "L9",
+      "id": "opencode_code_review_graph_env",
+      "community": 11,
+      "norm_label": "env"
+    },
+    {
+      "label": "package.json",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L1",
+      "id": "package",
+      "community": 3,
+      "norm_label": "package.json"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L2",
+      "id": "package_name",
+      "community": 3,
+      "norm_label": "name"
+    },
+    {
+      "label": "version",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "id": "package_version",
+      "community": 3,
+      "norm_label": "version"
+    },
+    {
+      "label": "private",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "id": "package_private",
+      "community": 3,
+      "norm_label": "private"
+    },
+    {
+      "label": "description",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L5",
+      "id": "package_description",
+      "community": 3,
+      "norm_label": "description"
+    },
+    {
+      "label": "type",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "id": "package_type",
+      "community": 3,
+      "norm_label": "type"
+    },
+    {
+      "label": "scripts",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "id": "package_scripts",
+      "community": 3,
+      "norm_label": "scripts"
+    },
+    {
+      "label": "dev",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L8",
+      "id": "package_scripts_dev",
+      "community": 3,
+      "norm_label": "dev"
+    },
+    {
+      "label": "deploy",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L9",
+      "id": "package_scripts_deploy",
+      "community": 3,
+      "norm_label": "deploy"
+    },
+    {
+      "label": "typecheck",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L10",
+      "id": "package_scripts_typecheck",
+      "community": 3,
+      "norm_label": "typecheck"
+    },
+    {
+      "label": "test",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L11",
+      "id": "package_scripts_test",
+      "community": 3,
+      "norm_label": "test"
+    },
+    {
+      "label": "test:watch",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L12",
+      "id": "package_scripts_test_watch",
+      "community": 3,
+      "norm_label": "test:watch"
+    },
+    {
+      "label": "db:create",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L13",
+      "id": "package_scripts_db_create",
+      "community": 3,
+      "norm_label": "db:create"
+    },
+    {
+      "label": "db:migrate:local",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L14",
+      "id": "package_scripts_db_migrate_local",
+      "community": 3,
+      "norm_label": "db:migrate:local"
+    },
+    {
+      "label": "db:migrate:remote",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L15",
+      "id": "package_scripts_db_migrate_remote",
+      "community": 3,
+      "norm_label": "db:migrate:remote"
+    },
+    {
+      "label": "tail",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L16",
+      "id": "package_scripts_tail",
+      "community": 3,
+      "norm_label": "tail"
+    },
+    {
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L18",
+      "id": "package_dependencies",
+      "community": 3,
+      "norm_label": "dependencies"
+    },
+    {
+      "label": "hono",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L19",
+      "id": "package_dependencies_hono",
+      "community": 3,
+      "norm_label": "hono"
+    },
+    {
+      "label": "devDependencies",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L21",
+      "id": "package_devdependencies",
+      "community": 3,
+      "norm_label": "devdependencies"
+    },
+    {
+      "label": "@cloudflare/vitest-pool-workers",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L22",
+      "id": "package_devdependencies_cloudflare_vitest_pool_workers",
+      "community": 3,
+      "norm_label": "@cloudflare/vitest-pool-workers"
+    },
+    {
+      "label": "@cloudflare/workers-types",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L23",
+      "id": "package_devdependencies_cloudflare_workers_types",
+      "community": 3,
+      "norm_label": "@cloudflare/workers-types"
+    },
+    {
+      "label": "typescript",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L24",
+      "id": "package_devdependencies_typescript",
+      "community": 3,
+      "norm_label": "typescript"
+    },
+    {
+      "label": "vitest",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L25",
+      "id": "package_devdependencies_vitest",
+      "community": 3,
+      "norm_label": "vitest"
+    },
+    {
+      "label": "wrangler",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L26",
+      "id": "package_devdependencies_wrangler",
+      "community": 3,
+      "norm_label": "wrangler"
+    },
+    {
+      "label": "backup.ts",
+      "file_type": "code",
+      "source_file": "src/cron/backup.ts",
+      "source_location": "L1",
+      "id": "cron_backup",
+      "community": 2,
+      "norm_label": "backup.ts"
+    },
+    {
+      "label": "TABLES",
+      "file_type": "code",
+      "source_file": "src/cron/backup.ts",
+      "source_location": "L5",
+      "id": "cron_backup_tables",
+      "community": 2,
+      "norm_label": "tables"
+    },
+    {
+      "label": "runBackup()",
+      "file_type": "code",
+      "source_file": "src/cron/backup.ts",
+      "source_location": "L7",
+      "id": "cron_backup_runbackup",
+      "community": 2,
+      "norm_label": "runbackup()"
+    },
+    {
+      "label": "cleanup.ts",
+      "file_type": "code",
+      "source_file": "src/cron/cleanup.ts",
+      "source_location": "L1",
+      "id": "cron_cleanup",
+      "community": 2,
+      "norm_label": "cleanup.ts"
+    },
+    {
+      "label": "runCleanup()",
+      "file_type": "code",
+      "source_file": "src/cron/cleanup.ts",
+      "source_location": "L5",
+      "id": "cron_cleanup_runcleanup",
+      "community": 2,
+      "norm_label": "runcleanup()"
+    },
+    {
+      "label": "admin.ts",
+      "file_type": "code",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L1",
+      "id": "handlers_admin",
+      "community": 2,
+      "norm_label": "admin.ts"
+    },
+    {
+      "label": "Ctx",
+      "file_type": "code",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L7",
+      "id": "handlers_admin_ctx",
+      "community": 2,
+      "norm_label": "ctx"
+    },
+    {
+      "label": "isAdminAuthed()",
+      "file_type": "code",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L12",
+      "id": "handlers_admin_isadminauthed",
+      "community": 2,
+      "norm_label": "isadminauthed()"
+    },
+    {
+      "label": "requireAdmin()",
+      "file_type": "code",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L19",
+      "id": "handlers_admin_requireadmin",
+      "community": 2,
+      "norm_label": "requireadmin()"
+    },
+    {
+      "label": "handleAdminLogin()",
+      "file_type": "code",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L26",
+      "id": "handlers_admin_handleadminlogin",
+      "community": 2,
+      "norm_label": "handleadminlogin()"
+    },
+    {
+      "label": "handleAdminLogout()",
+      "file_type": "code",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L60",
+      "id": "handlers_admin_handleadminlogout",
+      "community": 2,
+      "norm_label": "handleadminlogout()"
+    },
+    {
+      "label": "StatsRow",
+      "file_type": "code",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L72",
+      "id": "handlers_admin_statsrow",
+      "community": 2,
+      "norm_label": "statsrow"
+    },
+    {
+      "label": "RecentFile",
+      "file_type": "code",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L81",
+      "id": "handlers_admin_recentfile",
+      "community": 2,
+      "norm_label": "recentfile"
+    },
+    {
+      "label": "ReportRow",
+      "file_type": "code",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L93",
+      "id": "handlers_admin_reportrow",
+      "community": 2,
+      "norm_label": "reportrow"
+    },
+    {
+      "label": "loadStats()",
+      "file_type": "code",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L100",
+      "id": "handlers_admin_loadstats",
+      "community": 2,
+      "norm_label": "loadstats()"
+    },
+    {
+      "label": "loadRecentFiles()",
+      "file_type": "code",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L117",
+      "id": "handlers_admin_loadrecentfiles",
+      "community": 2,
+      "norm_label": "loadrecentfiles()"
+    },
+    {
+      "label": "loadOpenReports()",
+      "file_type": "code",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L130",
+      "id": "handlers_admin_loadopenreports",
+      "community": 2,
+      "norm_label": "loadopenreports()"
+    },
+    {
+      "label": "handleAdminStats()",
+      "file_type": "code",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L141",
+      "id": "handlers_admin_handleadminstats",
+      "community": 2,
+      "norm_label": "handleadminstats()"
+    },
+    {
+      "label": "handleAdminFiles()",
+      "file_type": "code",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L145",
+      "id": "handlers_admin_handleadminfiles",
+      "community": 2,
+      "norm_label": "handleadminfiles()"
+    },
+    {
+      "label": "handleAdminForceDelete()",
+      "file_type": "code",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L149",
+      "id": "handlers_admin_handleadminforcedelete",
+      "community": 2,
+      "norm_label": "handleadminforcedelete()"
+    },
+    {
+      "label": "handleAdminResolveReport()",
+      "file_type": "code",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L168",
+      "id": "handlers_admin_handleadminresolvereport",
+      "community": 2,
+      "norm_label": "handleadminresolvereport()"
+    },
+    {
+      "label": "handleAdminDashboard()",
+      "file_type": "code",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L177",
+      "id": "handlers_admin_handleadmindashboard",
+      "community": 2,
+      "norm_label": "handleadmindashboard()"
+    },
+    {
+      "label": "renderLogin()",
+      "file_type": "code",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L189",
+      "id": "handlers_admin_renderlogin",
+      "community": 2,
+      "norm_label": "renderlogin()"
+    },
+    {
+      "label": "renderDashboard()",
+      "file_type": "code",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L212",
+      "id": "handlers_admin_renderdashboard",
+      "community": 2,
+      "norm_label": "renderdashboard()"
+    },
+    {
+      "label": "formatBytes()",
+      "file_type": "code",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L297",
+      "id": "handlers_admin_formatbytes",
+      "community": 2,
+      "norm_label": "formatbytes()"
+    },
+    {
+      "label": "ago()",
+      "file_type": "code",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L304",
+      "id": "handlers_admin_ago",
+      "community": 2,
+      "norm_label": "ago()"
+    },
+    {
+      "label": "escapeHtml()",
+      "file_type": "code",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L317",
+      "id": "handlers_admin_escapehtml",
+      "community": 2,
+      "norm_label": "escapehtml()"
+    },
+    {
+      "label": "delete.ts",
+      "file_type": "code",
+      "source_file": "src/handlers/delete.ts",
+      "source_location": "L1",
+      "id": "handlers_delete",
+      "community": 2,
+      "norm_label": "delete.ts"
+    },
+    {
+      "label": "Ctx",
+      "file_type": "code",
+      "source_file": "src/handlers/delete.ts",
+      "source_location": "L5",
+      "id": "handlers_delete_ctx",
+      "community": 2,
+      "norm_label": "ctx"
+    },
+    {
+      "label": "handleOwnerDelete()",
+      "file_type": "code",
+      "source_file": "src/handlers/delete.ts",
+      "source_location": "L7",
+      "id": "handlers_delete_handleownerdelete",
+      "community": 2,
+      "norm_label": "handleownerdelete()"
+    },
+    {
+      "label": "download.ts",
+      "file_type": "code",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L1",
+      "id": "handlers_download",
+      "community": 1,
+      "norm_label": "download.ts"
+    },
+    {
+      "label": "Ctx",
+      "file_type": "code",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L9",
+      "id": "handlers_download_ctx",
+      "community": 1,
+      "norm_label": "ctx"
+    },
+    {
+      "label": "userHasUnlock()",
+      "file_type": "code",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L11",
+      "id": "handlers_download_userhasunlock",
+      "community": 1,
+      "norm_label": "userhasunlock()"
+    },
+    {
+      "label": "handleLanding()",
+      "file_type": "code",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L17",
+      "id": "handlers_download_handlelanding",
+      "community": 1,
+      "norm_label": "handlelanding()"
+    },
+    {
+      "label": "handleDownload()",
+      "file_type": "code",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L39",
+      "id": "handlers_download_handledownload",
+      "community": 1,
+      "norm_label": "handledownload()"
+    },
+    {
+      "label": "renderNotFound()",
+      "file_type": "code",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L100",
+      "id": "handlers_download_rendernotfound",
+      "community": 1,
+      "norm_label": "rendernotfound()"
+    },
+    {
+      "label": "renderUnlockPrompt()",
+      "file_type": "code",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L108",
+      "id": "handlers_download_renderunlockprompt",
+      "community": 1,
+      "norm_label": "renderunlockprompt()"
+    },
+    {
+      "label": "renderLanding()",
+      "file_type": "code",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L119",
+      "id": "handlers_download_renderlanding",
+      "community": 1,
+      "norm_label": "renderlanding()"
+    },
+    {
+      "label": "wrap()",
+      "file_type": "code",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L139",
+      "id": "handlers_download_wrap",
+      "community": 1,
+      "norm_label": "wrap()"
+    },
+    {
+      "label": "baseCSS()",
+      "file_type": "code",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L146",
+      "id": "handlers_download_basecss",
+      "community": 1,
+      "norm_label": "basecss()"
+    },
+    {
+      "label": "formatBytes()",
+      "file_type": "code",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L166",
+      "id": "handlers_download_formatbytes",
+      "community": 1,
+      "norm_label": "formatbytes()"
+    },
+    {
+      "label": "escapeHtml()",
+      "file_type": "code",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L173",
+      "id": "handlers_download_escapehtml",
+      "community": 1,
+      "norm_label": "escapehtml()"
+    },
+    {
+      "label": "report.ts",
+      "file_type": "code",
+      "source_file": "src/handlers/report.ts",
+      "source_location": "L1",
+      "id": "handlers_report",
+      "community": 10,
+      "norm_label": "report.ts"
+    },
+    {
+      "label": "Ctx",
+      "file_type": "code",
+      "source_file": "src/handlers/report.ts",
+      "source_location": "L7",
+      "id": "handlers_report_ctx",
+      "community": 10,
+      "norm_label": "ctx"
+    },
+    {
+      "label": "handleReport()",
+      "file_type": "code",
+      "source_file": "src/handlers/report.ts",
+      "source_location": "L11",
+      "id": "handlers_report_handlereport",
+      "community": 10,
+      "norm_label": "handlereport()"
+    },
+    {
+      "label": "unlock.ts",
+      "file_type": "code",
+      "source_file": "src/handlers/unlock.ts",
+      "source_location": "L1",
+      "id": "handlers_unlock",
+      "community": 7,
+      "norm_label": "unlock.ts"
+    },
+    {
+      "label": "Ctx",
+      "file_type": "code",
+      "source_file": "src/handlers/unlock.ts",
+      "source_location": "L6",
+      "id": "handlers_unlock_ctx",
+      "community": 7,
+      "norm_label": "ctx"
+    },
+    {
+      "label": "extractPassword()",
+      "file_type": "code",
+      "source_file": "src/handlers/unlock.ts",
+      "source_location": "L8",
+      "id": "handlers_unlock_extractpassword",
+      "community": 7,
+      "norm_label": "extractpassword()"
+    },
+    {
+      "label": "handleUnlock()",
+      "file_type": "code",
+      "source_file": "src/handlers/unlock.ts",
+      "source_location": "L27",
+      "id": "handlers_unlock_handleunlock",
+      "community": 7,
+      "norm_label": "handleunlock()"
+    },
+    {
+      "label": "upload.ts",
+      "file_type": "code",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L1",
+      "id": "handlers_upload",
+      "community": 0,
+      "norm_label": "upload.ts"
+    },
+    {
+      "label": "Ctx",
+      "file_type": "code",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L16",
+      "id": "handlers_upload_ctx",
+      "community": 0,
+      "norm_label": "ctx"
+    },
+    {
+      "label": "isAdmin()",
+      "file_type": "code",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L18",
+      "id": "handlers_upload_isadmin",
+      "community": 0,
+      "norm_label": "isadmin()"
+    },
+    {
+      "label": "handleUpload()",
+      "file_type": "code",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L22",
+      "id": "handlers_upload_handleupload",
+      "community": 0,
+      "norm_label": "handleupload()"
+    },
+    {
+      "label": "index.ts",
+      "file_type": "code",
+      "source_file": "src/index.ts",
+      "source_location": "L1",
+      "id": "src_index",
+      "community": 2,
+      "norm_label": "index.ts"
+    },
+    {
+      "label": "Bindings",
+      "file_type": "code",
+      "source_file": "src/index.ts",
+      "source_location": "L23",
+      "id": "src_index_bindings",
+      "community": 2,
+      "norm_label": "bindings"
+    },
+    {
+      "label": "app",
+      "file_type": "code",
+      "source_file": "src/index.ts",
+      "source_location": "L40",
+      "id": "src_index_app",
+      "community": 2,
+      "norm_label": "app"
+    },
+    {
+      "label": "cookies.ts",
+      "file_type": "code",
+      "source_file": "src/lib/cookies.ts",
+      "source_location": "L1",
+      "id": "lib_cookies",
+      "community": 1,
+      "norm_label": "cookies.ts"
+    },
+    {
+      "label": "parseCookie()",
+      "file_type": "code",
+      "source_file": "src/lib/cookies.ts",
+      "source_location": "L1",
+      "id": "lib_cookies_parsecookie",
+      "community": 1,
+      "norm_label": "parsecookie()"
+    },
+    {
+      "label": "crypto.ts",
+      "file_type": "code",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L1",
+      "id": "lib_crypto",
+      "community": 7,
+      "norm_label": "crypto.ts"
+    },
+    {
+      "label": "bytesToHex()",
+      "file_type": "code",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L9",
+      "id": "lib_crypto_bytestohex",
+      "community": 7,
+      "norm_label": "bytestohex()"
+    },
+    {
+      "label": "hexToBytes()",
+      "file_type": "code",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L13",
+      "id": "lib_crypto_hextobytes",
+      "community": 7,
+      "norm_label": "hextobytes()"
+    },
+    {
+      "label": "timingSafeStringEqual()",
+      "file_type": "code",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L21",
+      "id": "lib_crypto_timingsafestringequal",
+      "community": 7,
+      "norm_label": "timingsafestringequal()"
+    },
+    {
+      "label": "pbkdf2()",
+      "file_type": "code",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L28",
+      "id": "lib_crypto_pbkdf2",
+      "community": 7,
+      "norm_label": "pbkdf2()"
+    },
+    {
+      "label": "hashPassword()",
+      "file_type": "code",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L48",
+      "id": "lib_crypto_hashpassword",
+      "community": 7,
+      "norm_label": "hashpassword()"
+    },
+    {
+      "label": "verifyPassword()",
+      "file_type": "code",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L54",
+      "id": "lib_crypto_verifypassword",
+      "community": 7,
+      "norm_label": "verifypassword()"
+    },
+    {
+      "label": "hmac()",
+      "file_type": "code",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L71",
+      "id": "lib_crypto_hmac",
+      "community": 7,
+      "norm_label": "hmac()"
+    },
+    {
+      "label": "signUnlockToken()",
+      "file_type": "code",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L87",
+      "id": "lib_crypto_signunlocktoken",
+      "community": 7,
+      "norm_label": "signunlocktoken()"
+    },
+    {
+      "label": "verifyUnlockToken()",
+      "file_type": "code",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L98",
+      "id": "lib_crypto_verifyunlocktoken",
+      "community": 7,
+      "norm_label": "verifyunlocktoken()"
+    },
+    {
+      "label": "db.ts",
+      "file_type": "code",
+      "source_file": "src/lib/db.ts",
+      "source_location": "L1",
+      "id": "lib_db",
+      "community": 1,
+      "norm_label": "db.ts"
+    },
+    {
+      "label": "NewFileRow",
+      "file_type": "code",
+      "source_file": "src/lib/db.ts",
+      "source_location": "L3",
+      "id": "lib_db_newfilerow",
+      "community": 1,
+      "norm_label": "newfilerow"
+    },
+    {
+      "label": "insertFile()",
+      "file_type": "code",
+      "source_file": "src/lib/db.ts",
+      "source_location": "L17",
+      "id": "lib_db_insertfile",
+      "community": 1,
+      "norm_label": "insertfile()"
+    },
+    {
+      "label": "DownloadClaim",
+      "file_type": "code",
+      "source_file": "src/lib/db.ts",
+      "source_location": "L31",
+      "id": "lib_db_downloadclaim",
+      "community": 1,
+      "norm_label": "downloadclaim"
+    },
+    {
+      "label": "claimDownload()",
+      "file_type": "code",
+      "source_file": "src/lib/db.ts",
+      "source_location": "L43",
+      "id": "lib_db_claimdownload",
+      "community": 1,
+      "norm_label": "claimdownload()"
+    },
+    {
+      "label": "FileMeta",
+      "file_type": "code",
+      "source_file": "src/lib/db.ts",
+      "source_location": "L57",
+      "id": "lib_db_filemeta",
+      "community": 1,
+      "norm_label": "filemeta"
+    },
+    {
+      "label": "getFileMeta()",
+      "file_type": "code",
+      "source_file": "src/lib/db.ts",
+      "source_location": "L67",
+      "id": "lib_db_getfilemeta",
+      "community": 1,
+      "norm_label": "getfilemeta()"
+    },
+    {
+      "label": "getTotalStorageBytes()",
+      "file_type": "code",
+      "source_file": "src/lib/db.ts",
+      "source_location": "L77",
+      "id": "lib_db_gettotalstoragebytes",
+      "community": 0,
+      "norm_label": "gettotalstoragebytes()"
+    },
+    {
+      "label": "getStorageBytesByIP()",
+      "file_type": "code",
+      "source_file": "src/lib/db.ts",
+      "source_location": "L84",
+      "id": "lib_db_getstoragebytesbyip",
+      "community": 0,
+      "norm_label": "getstoragebytesbyip()"
+    },
+    {
+      "label": "markDeleted()",
+      "file_type": "code",
+      "source_file": "src/lib/db.ts",
+      "source_location": "L97",
+      "id": "lib_db_markdeleted",
+      "community": 1,
+      "norm_label": "markdeleted()"
+    },
+    {
+      "label": "id.ts",
+      "file_type": "code",
+      "source_file": "src/lib/id.ts",
+      "source_location": "L1",
+      "id": "lib_id",
+      "community": 0,
+      "norm_label": "id.ts"
+    },
+    {
+      "label": "generateFileId()",
+      "file_type": "code",
+      "source_file": "src/lib/id.ts",
+      "source_location": "L5",
+      "id": "lib_id_generatefileid",
+      "community": 0,
+      "norm_label": "generatefileid()"
+    },
+    {
+      "label": "generateOwnerToken()",
+      "file_type": "code",
+      "source_file": "src/lib/id.ts",
+      "source_location": "L16",
+      "id": "lib_id_generateownertoken",
+      "community": 0,
+      "norm_label": "generateownertoken()"
+    },
+    {
+      "label": "RESERVED_FILENAMES",
+      "file_type": "code",
+      "source_file": "src/lib/id.ts",
+      "source_location": "L22",
+      "id": "lib_id_reserved_filenames",
+      "community": 0,
+      "norm_label": "reserved_filenames"
+    },
+    {
+      "label": "looksLikeId()",
+      "file_type": "code",
+      "source_file": "src/lib/id.ts",
+      "source_location": "L28",
+      "id": "lib_id_lookslikeid",
+      "community": 2,
+      "norm_label": "lookslikeid()"
+    },
+    {
+      "label": "isReservedFilename()",
+      "file_type": "code",
+      "source_file": "src/lib/id.ts",
+      "source_location": "L32",
+      "id": "lib_id_isreservedfilename",
+      "community": 0,
+      "norm_label": "isreservedfilename()"
+    },
+    {
+      "label": "sanitizeFilename()",
+      "file_type": "code",
+      "source_file": "src/lib/id.ts",
+      "source_location": "L36",
+      "id": "lib_id_sanitizefilename",
+      "community": 0,
+      "norm_label": "sanitizefilename()"
+    },
+    {
+      "label": "ip.ts",
+      "file_type": "code",
+      "source_file": "src/lib/ip.ts",
+      "source_location": "L1",
+      "id": "lib_ip",
+      "community": 10,
+      "norm_label": "ip.ts"
+    },
+    {
+      "label": "getClientIP()",
+      "file_type": "code",
+      "source_file": "src/lib/ip.ts",
+      "source_location": "L1",
+      "id": "lib_ip_getclientip",
+      "community": 10,
+      "norm_label": "getclientip()"
+    },
+    {
+      "label": "hashIP()",
+      "file_type": "code",
+      "source_file": "src/lib/ip.ts",
+      "source_location": "L9",
+      "id": "lib_ip_haship",
+      "community": 10,
+      "norm_label": "haship()"
+    },
+    {
+      "label": "knobs.ts",
+      "file_type": "code",
+      "source_file": "src/lib/knobs.ts",
+      "source_location": "L1",
+      "id": "lib_knobs",
+      "community": 0,
+      "norm_label": "knobs.ts"
+    },
+    {
+      "label": "KnobError",
+      "file_type": "code",
+      "source_file": "src/lib/knobs.ts",
+      "source_location": "L3",
+      "id": "lib_knobs_knoberror",
+      "community": 0,
+      "norm_label": "knoberror"
+    },
+    {
+      "label": "parseExpirySeconds()",
+      "file_type": "code",
+      "source_file": "src/lib/knobs.ts",
+      "source_location": "L5",
+      "id": "lib_knobs_parseexpiryseconds",
+      "community": 0,
+      "norm_label": "parseexpiryseconds()"
+    },
+    {
+      "label": "parseMaxDownloads()",
+      "file_type": "code",
+      "source_file": "src/lib/knobs.ts",
+      "source_location": "L24",
+      "id": "lib_knobs_parsemaxdownloads",
+      "community": 0,
+      "norm_label": "parsemaxdownloads()"
+    },
+    {
+      "label": "getHeaderOrQuery()",
+      "file_type": "code",
+      "source_file": "src/lib/knobs.ts",
+      "source_location": "L41",
+      "id": "lib_knobs_getheaderorquery",
+      "community": 0,
+      "norm_label": "getheaderorquery()"
+    },
+    {
+      "label": "turnstile.ts",
+      "file_type": "code",
+      "source_file": "src/lib/turnstile.ts",
+      "source_location": "L1",
+      "id": "lib_turnstile",
+      "community": 0,
+      "norm_label": "turnstile.ts"
+    },
+    {
+      "label": "verifyTurnstile()",
+      "file_type": "code",
+      "source_file": "src/lib/turnstile.ts",
+      "source_location": "L3",
+      "id": "lib_turnstile_verifyturnstile",
+      "community": 0,
+      "norm_label": "verifyturnstile()"
+    },
+    {
+      "label": "ua.ts",
+      "file_type": "code",
+      "source_file": "src/lib/ua.ts",
+      "source_location": "L1",
+      "id": "lib_ua",
+      "community": 0,
+      "norm_label": "ua.ts"
+    },
+    {
+      "label": "UAClass",
+      "file_type": "code",
+      "source_file": "src/lib/ua.ts",
+      "source_location": "L1",
+      "id": "lib_ua_uaclass",
+      "community": 0,
+      "norm_label": "uaclass"
+    },
+    {
+      "label": "classifyUA()",
+      "file_type": "code",
+      "source_file": "src/lib/ua.ts",
+      "source_location": "L3",
+      "id": "lib_ua_classifyua",
+      "community": 0,
+      "norm_label": "classifyua()"
+    },
+    {
+      "label": "isCurlClient()",
+      "file_type": "code",
+      "source_file": "src/lib/ua.ts",
+      "source_location": "L11",
+      "id": "lib_ua_iscurlclient",
+      "community": 0,
+      "norm_label": "iscurlclient()"
+    },
+    {
+      "label": "home.ts",
+      "file_type": "code",
+      "source_file": "src/web/home.ts",
+      "source_location": "L1",
+      "id": "web_home",
+      "community": 2,
+      "norm_label": "home.ts"
+    },
+    {
+      "label": "renderHomePage()",
+      "file_type": "code",
+      "source_file": "src/web/home.ts",
+      "source_location": "L4",
+      "id": "web_home_renderhomepage",
+      "community": 2,
+      "norm_label": "renderhomepage()"
+    },
+    {
+      "label": "legal.ts",
+      "file_type": "code",
+      "source_file": "src/web/legal.ts",
+      "source_location": "L1",
+      "id": "web_legal",
+      "community": 2,
+      "norm_label": "legal.ts"
+    },
+    {
+      "label": "wrap()",
+      "file_type": "code",
+      "source_file": "src/web/legal.ts",
+      "source_location": "L8",
+      "id": "web_legal_wrap",
+      "community": 2,
+      "norm_label": "wrap()"
+    },
+    {
+      "label": "renderTerms()",
+      "file_type": "code",
+      "source_file": "src/web/legal.ts",
+      "source_location": "L27",
+      "id": "web_legal_renderterms",
+      "community": 2,
+      "norm_label": "renderterms()"
+    },
+    {
+      "label": "renderPrivacy()",
+      "file_type": "code",
+      "source_file": "src/web/legal.ts",
+      "source_location": "L67",
+      "id": "web_legal_renderprivacy",
+      "community": 2,
+      "norm_label": "renderprivacy()"
+    },
+    {
+      "label": "renderDmca()",
+      "file_type": "code",
+      "source_file": "src/web/legal.ts",
+      "source_location": "L102",
+      "id": "web_legal_renderdmca",
+      "community": 2,
+      "norm_label": "renderdmca()"
+    },
+    {
+      "label": "static.ts",
+      "file_type": "code",
+      "source_file": "src/web/static.ts",
+      "source_location": "L1",
+      "id": "web_static",
+      "community": 2,
+      "norm_label": "static.ts"
+    },
+    {
+      "label": "crypto.test.ts",
+      "file_type": "code",
+      "source_file": "tests/crypto.test.ts",
+      "source_location": "L1",
+      "id": "tests_crypto_test",
+      "community": 7,
+      "norm_label": "crypto.test.ts"
+    },
+    {
+      "label": "id.test.ts",
+      "file_type": "code",
+      "source_file": "tests/id.test.ts",
+      "source_location": "L1",
+      "id": "tests_id_test",
+      "community": 0,
+      "norm_label": "id.test.ts"
+    },
+    {
+      "label": "apply-migrations.ts",
+      "file_type": "code",
+      "source_file": "tests/integration/apply-migrations.ts",
+      "source_location": "L1",
+      "id": "integration_apply_migrations",
+      "community": 17,
+      "norm_label": "apply-migrations.ts"
+    },
+    {
+      "label": "cron.test.ts",
+      "file_type": "code",
+      "source_file": "tests/integration/cron.test.ts",
+      "source_location": "L1",
+      "id": "integration_cron_test",
+      "community": 1,
+      "norm_label": "cron.test.ts"
+    },
+    {
+      "label": "seed()",
+      "file_type": "code",
+      "source_file": "tests/integration/cron.test.ts",
+      "source_location": "L8",
+      "id": "integration_cron_test_seed",
+      "community": 1,
+      "norm_label": "seed()"
+    },
+    {
+      "label": "isDeleted()",
+      "file_type": "code",
+      "source_file": "tests/integration/cron.test.ts",
+      "source_location": "L35",
+      "id": "integration_cron_test_isdeleted",
+      "community": 1,
+      "norm_label": "isdeleted()"
+    },
+    {
+      "label": "lifecycle.test.ts",
+      "file_type": "code",
+      "source_file": "tests/integration/lifecycle.test.ts",
+      "source_location": "L1",
+      "id": "integration_lifecycle_test",
+      "community": 1,
+      "norm_label": "lifecycle.test.ts"
+    },
+    {
+      "label": "CURL",
+      "file_type": "code",
+      "source_file": "tests/integration/lifecycle.test.ts",
+      "source_location": "L8",
+      "id": "integration_lifecycle_test_curl",
+      "community": 1,
+      "norm_label": "curl"
+    },
+    {
+      "label": "upload()",
+      "file_type": "code",
+      "source_file": "tests/integration/lifecycle.test.ts",
+      "source_location": "L10",
+      "id": "integration_lifecycle_test_upload",
+      "community": 1,
+      "norm_label": "upload()"
+    },
+    {
+      "label": "downloadsUsed()",
+      "file_type": "code",
+      "source_file": "tests/integration/lifecycle.test.ts",
+      "source_location": "L26",
+      "id": "integration_lifecycle_test_downloadsused",
+      "community": 1,
+      "norm_label": "downloadsused()"
+    },
+    {
+      "label": "start()",
+      "file_type": "code",
+      "source_file": "tests/integration/lifecycle.test.ts",
+      "source_location": "L51",
+      "id": "integration_lifecycle_test_start",
+      "community": 1,
+      "norm_label": "start()"
+    },
+    {
+      "label": "ip.test.ts",
+      "file_type": "code",
+      "source_file": "tests/ip.test.ts",
+      "source_location": "L1",
+      "id": "tests_ip_test",
+      "community": 10,
+      "norm_label": "ip.test.ts"
+    },
+    {
+      "label": "knobs.test.ts",
+      "file_type": "code",
+      "source_file": "tests/knobs.test.ts",
+      "source_location": "L1",
+      "id": "tests_knobs_test",
+      "community": 0,
+      "norm_label": "knobs.test.ts"
+    },
+    {
+      "label": "ua.test.ts",
+      "file_type": "code",
+      "source_file": "tests/ua.test.ts",
+      "source_location": "L1",
+      "id": "tests_ua_test",
+      "community": 0,
+      "norm_label": "ua.test.ts"
+    },
+    {
+      "label": "tsconfig.json",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L1",
+      "id": "tsconfig",
+      "community": 6,
+      "norm_label": "tsconfig.json"
+    },
+    {
+      "label": "compilerOptions",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L2",
+      "id": "tsconfig_compileroptions",
+      "community": 6,
+      "norm_label": "compileroptions"
+    },
+    {
+      "label": "target",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L3",
+      "id": "tsconfig_compileroptions_target",
+      "community": 6,
+      "norm_label": "target"
+    },
+    {
+      "label": "module",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L4",
+      "id": "tsconfig_compileroptions_module",
+      "community": 6,
+      "norm_label": "module"
+    },
+    {
+      "label": "moduleResolution",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L5",
+      "id": "tsconfig_compileroptions_moduleresolution",
+      "community": 6,
+      "norm_label": "moduleresolution"
+    },
+    {
+      "label": "lib",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L6",
+      "id": "tsconfig_compileroptions_lib",
+      "community": 6,
+      "norm_label": "lib"
+    },
+    {
+      "label": "types",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L7",
+      "id": "tsconfig_compileroptions_types",
+      "community": 6,
+      "norm_label": "types"
+    },
+    {
+      "label": "strict",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L8",
+      "id": "tsconfig_compileroptions_strict",
+      "community": 6,
+      "norm_label": "strict"
+    },
+    {
+      "label": "noUncheckedIndexedAccess",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L9",
+      "id": "tsconfig_compileroptions_nouncheckedindexedaccess",
+      "community": 6,
+      "norm_label": "nouncheckedindexedaccess"
+    },
+    {
+      "label": "esModuleInterop",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L10",
+      "id": "tsconfig_compileroptions_esmoduleinterop",
+      "community": 6,
+      "norm_label": "esmoduleinterop"
+    },
+    {
+      "label": "skipLibCheck",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L11",
+      "id": "tsconfig_compileroptions_skiplibcheck",
+      "community": 6,
+      "norm_label": "skiplibcheck"
+    },
+    {
+      "label": "resolveJsonModule",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L12",
+      "id": "tsconfig_compileroptions_resolvejsonmodule",
+      "community": 6,
+      "norm_label": "resolvejsonmodule"
+    },
+    {
+      "label": "isolatedModules",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L13",
+      "id": "tsconfig_compileroptions_isolatedmodules",
+      "community": 6,
+      "norm_label": "isolatedmodules"
+    },
+    {
+      "label": "noEmit",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L14",
+      "id": "tsconfig_compileroptions_noemit",
+      "community": 6,
+      "norm_label": "noemit"
+    },
+    {
+      "label": "jsx",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L15",
+      "id": "tsconfig_compileroptions_jsx",
+      "community": 6,
+      "norm_label": "jsx"
+    },
+    {
+      "label": "jsxImportSource",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L16",
+      "id": "tsconfig_compileroptions_jsximportsource",
+      "community": 6,
+      "norm_label": "jsximportsource"
+    },
+    {
+      "label": "include",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L18",
+      "id": "tsconfig_include",
+      "community": 6,
+      "norm_label": "include"
+    },
+    {
+      "label": "vitest.config.ts",
+      "file_type": "code",
+      "source_file": "vitest.config.ts",
+      "source_location": "L1",
+      "id": "vitest_config",
+      "community": 9,
+      "norm_label": "vitest.config.ts"
+    },
+    {
+      "label": "AGENTS.md",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L1",
+      "id": "agents",
+      "community": 12,
+      "norm_label": "agents.md"
+    },
+    {
+      "label": "MCP Tools: code-review-graph",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L2",
+      "id": "agents_mcp_tools_code_review_graph",
+      "community": 12,
+      "norm_label": "mcp tools: code-review-graph"
+    },
+    {
+      "label": "When to use graph tools FIRST",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L10",
+      "id": "agents_when_to_use_graph_tools_first",
+      "community": 12,
+      "norm_label": "when to use graph tools first"
+    },
+    {
+      "label": "Key Tools",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L20",
+      "id": "agents_key_tools",
+      "community": 12,
+      "norm_label": "key tools"
+    },
+    {
+      "label": "Workflow",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L33",
+      "id": "agents_workflow",
+      "community": 12,
+      "norm_label": "workflow"
+    },
+    {
+      "label": "CLAUDE.md",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L1",
+      "id": "claude",
+      "community": 13,
+      "norm_label": "claude.md"
+    },
+    {
+      "label": "MCP Tools: code-review-graph",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L2",
+      "id": "claude_mcp_tools_code_review_graph",
+      "community": 13,
+      "norm_label": "mcp tools: code-review-graph"
+    },
+    {
+      "label": "When to use graph tools FIRST",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L10",
+      "id": "claude_when_to_use_graph_tools_first",
+      "community": 13,
+      "norm_label": "when to use graph tools first"
+    },
+    {
+      "label": "Key Tools",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L20",
+      "id": "claude_key_tools",
+      "community": 13,
+      "norm_label": "key tools"
+    },
+    {
+      "label": "Workflow",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L33",
+      "id": "claude_workflow",
+      "community": 13,
+      "norm_label": "workflow"
+    },
+    {
+      "label": "GEMINI.md",
+      "file_type": "document",
+      "source_file": "GEMINI.md",
+      "source_location": "L1",
+      "id": "gemini",
+      "community": 14,
+      "norm_label": "gemini.md"
+    },
+    {
+      "label": "MCP Tools: code-review-graph",
+      "file_type": "document",
+      "source_file": "GEMINI.md",
+      "source_location": "L2",
+      "id": "gemini_mcp_tools_code_review_graph",
+      "community": 14,
+      "norm_label": "mcp tools: code-review-graph"
+    },
+    {
+      "label": "When to use graph tools FIRST",
+      "file_type": "document",
+      "source_file": "GEMINI.md",
+      "source_location": "L10",
+      "id": "gemini_when_to_use_graph_tools_first",
+      "community": 14,
+      "norm_label": "when to use graph tools first"
+    },
+    {
+      "label": "Key Tools",
+      "file_type": "document",
+      "source_file": "GEMINI.md",
+      "source_location": "L20",
+      "id": "gemini_key_tools",
+      "community": 14,
+      "norm_label": "key tools"
+    },
+    {
+      "label": "Workflow",
+      "file_type": "document",
+      "source_file": "GEMINI.md",
+      "source_location": "L33",
+      "id": "gemini_workflow",
+      "community": 14,
+      "norm_label": "workflow"
+    },
+    {
+      "label": "PLAN.md",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L1",
+      "id": "plan",
+      "community": 8,
+      "norm_label": "plan.md"
+    },
+    {
+      "label": "Openshare v2 \u2014 `freeshare.biz`",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L2",
+      "id": "plan_openshare_v2_freeshare_biz",
+      "community": 8,
+      "norm_label": "openshare v2 \u2014 `freeshare.biz`"
+    },
+    {
+      "label": "Goals",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L6",
+      "id": "plan_goals",
+      "community": 8,
+      "norm_label": "goals"
+    },
+    {
+      "label": "Stack (locked)",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L15",
+      "id": "plan_stack_locked",
+      "community": 8,
+      "norm_label": "stack (locked)"
+    },
+    {
+      "label": "\u26a0 Critical constraint: Workers request body size",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L35",
+      "id": "plan_critical_constraint_workers_request_body_size",
+      "community": 8,
+      "norm_label": "\u26a0 critical constraint: workers request body size"
+    },
+    {
+      "label": "Architecture",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L52",
+      "id": "plan_architecture",
+      "community": 8,
+      "norm_label": "architecture"
+    },
+    {
+      "label": "Data model (D1)",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L70",
+      "id": "plan_data_model_d1",
+      "community": 8,
+      "norm_label": "data model (d1)"
+    },
+    {
+      "label": "API surface",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L103",
+      "id": "plan_api_surface",
+      "community": 8,
+      "norm_label": "api surface"
+    },
+    {
+      "label": "Critical implementation details",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L126",
+      "id": "plan_critical_implementation_details",
+      "community": 8,
+      "norm_label": "critical implementation details"
+    },
+    {
+      "label": "Phased build",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L176",
+      "id": "plan_phased_build",
+      "community": 8,
+      "norm_label": "phased build"
+    },
+    {
+      "label": "Cost projection (monthly, light traffic)",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L191",
+      "id": "plan_cost_projection_monthly_light_traffic",
+      "community": 8,
+      "norm_label": "cost projection (monthly, light traffic)"
+    },
+    {
+      "label": "Open decisions (answer before Phase 1)",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L208",
+      "id": "plan_open_decisions_answer_before_phase_1",
+      "community": 8,
+      "norm_label": "open decisions (answer before phase 1)"
+    },
+    {
+      "label": "Operations / abuse / legal (non-optional for public launch)",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L217",
+      "id": "plan_operations_abuse_legal_non_optional_for_public_launch",
+      "community": 8,
+      "norm_label": "operations / abuse / legal (non-optional for public launch)"
+    },
+    {
+      "label": "Out of scope (v1)",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L226",
+      "id": "plan_out_of_scope_v1",
+      "community": 8,
+      "norm_label": "out of scope (v1)"
+    },
+    {
+      "label": "/autoplan Review \u2014 freeshare.biz",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L238",
+      "id": "plan_autoplan_review_freeshare_biz",
+      "community": 8,
+      "norm_label": "/autoplan review \u2014 freeshare.biz"
+    },
+    {
+      "label": "Decision Audit Trail",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L245",
+      "id": "plan_decision_audit_trail",
+      "community": 8,
+      "norm_label": "decision audit trail"
+    },
+    {
+      "label": "What already exists (sub-problem -> shipped code)",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L261",
+      "id": "plan_what_already_exists_sub_problem_shipped_code",
+      "community": 8,
+      "norm_label": "what already exists (sub-problem -> shipped code)"
+    },
+    {
+      "label": "NOT in scope (deferred -> write to TODOS.md)",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L278",
+      "id": "plan_not_in_scope_deferred_write_to_todos_md",
+      "community": 8,
+      "norm_label": "not in scope (deferred -> write to todos.md)"
+    },
+    {
+      "label": "CEO Review (Strategy & Scope) \u2014 SELECTIVE EXPANSION",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L287",
+      "id": "plan_ceo_review_strategy_scope_selective_expansion",
+      "community": 8,
+      "norm_label": "ceo review (strategy & scope) \u2014 selective expansion"
+    },
+    {
+      "label": "Design Review (7 dimensions) \u2014 `web/home.ts` + landing/admin",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L322",
+      "id": "plan_design_review_7_dimensions_web_home_ts_landing_admin",
+      "community": 8,
+      "norm_label": "design review (7 dimensions) \u2014 `web/home.ts` + landing/admin"
+    },
+    {
+      "label": "Eng Review \u2014 Architecture",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L336",
+      "id": "plan_eng_review_architecture",
+      "community": 8,
+      "norm_label": "eng review \u2014 architecture"
+    },
+    {
+      "label": "Eng Review \u2014 Confirmed bugs (auto-decided to fix; in blast radius, < 1 file each)",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L365",
+      "id": "plan_eng_review_confirmed_bugs_auto_decided_to_fix_in_blast_radius_1_file_each",
+      "community": 8,
+      "norm_label": "eng review \u2014 confirmed bugs (auto-decided to fix; in blast radius, < 1 file each)"
+    },
+    {
+      "label": "Known Limitations (operator-accepted premises \u2014 documented, NOT fixed)",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L380",
+      "id": "plan_known_limitations_operator_accepted_premises_documented_not_fixed",
+      "community": 8,
+      "norm_label": "known limitations (operator-accepted premises \u2014 documented, not fixed)"
+    },
+    {
+      "label": "Completion Summary",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L389",
+      "id": "plan_completion_summary",
+      "community": 8,
+      "norm_label": "completion summary"
+    },
+    {
+      "label": "GSTACK REVIEW REPORT",
+      "file_type": "document",
+      "source_file": "PLAN.md",
+      "source_location": "L403",
+      "id": "plan_gstack_review_report",
+      "community": 8,
+      "norm_label": "gstack review report"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "readme",
+      "community": 4,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "freeshare",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "readme_freeshare",
+      "community": 4,
+      "norm_label": "freeshare"
+    },
+    {
+      "label": "Repo layout",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L19",
+      "id": "readme_repo_layout",
+      "community": 4,
+      "norm_label": "repo layout"
+    },
+    {
+      "label": "Local development",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L35",
+      "id": "readme_local_development",
+      "community": 4,
+      "norm_label": "local development"
+    },
+    {
+      "label": "Production deployment \u2014 Cloudflare setup checklist",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L49",
+      "id": "readme_production_deployment_cloudflare_setup_checklist",
+      "community": 4,
+      "norm_label": "production deployment \u2014 cloudflare setup checklist"
+    },
+    {
+      "label": "1. Cloudflare account + Wrangler CLI",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L53",
+      "id": "readme_1_cloudflare_account_wrangler_cli",
+      "community": 4,
+      "norm_label": "1. cloudflare account + wrangler cli"
+    },
+    {
+      "label": "2. Register the domain",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L60",
+      "id": "readme_2_register_the_domain",
+      "community": 4,
+      "norm_label": "2. register the domain"
+    },
+    {
+      "label": "3. Create R2 bucket",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L64",
+      "id": "readme_3_create_r2_bucket",
+      "community": 4,
+      "norm_label": "3. create r2 bucket"
+    },
+    {
+      "label": "4. Create D1 database",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L72",
+      "id": "readme_4_create_d1_database",
+      "community": 4,
+      "norm_label": "4. create d1 database"
+    },
+    {
+      "label": "5. Configure secrets",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L81",
+      "id": "readme_5_configure_secrets",
+      "community": 4,
+      "norm_label": "5. configure secrets"
+    },
+    {
+      "label": "6. Configure custom domain route",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L96",
+      "id": "readme_6_configure_custom_domain_route",
+      "community": 4,
+      "norm_label": "6. configure custom domain route"
+    },
+    {
+      "label": "7. Deploy",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L105",
+      "id": "readme_7_deploy",
+      "community": 4,
+      "norm_label": "7. deploy"
+    },
+    {
+      "label": "8. Enable Turnstile (CAPTCHA for web uploads)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L113",
+      "id": "readme_8_enable_turnstile_captcha_for_web_uploads",
+      "community": 4,
+      "norm_label": "8. enable turnstile (captcha for web uploads)"
+    },
+    {
+      "label": "9. Enable CSAM Scanning",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L129",
+      "id": "readme_9_enable_csam_scanning",
+      "community": 4,
+      "norm_label": "9. enable csam scanning"
+    },
+    {
+      "label": "10. Configure Email Routing for `abuse@`",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L135",
+      "id": "readme_10_configure_email_routing_for_abuse",
+      "community": 4,
+      "norm_label": "10. configure email routing for `abuse@`"
+    },
+    {
+      "label": "11. Configure rate limiting",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L145",
+      "id": "readme_11_configure_rate_limiting",
+      "community": 4,
+      "norm_label": "11. configure rate limiting"
+    },
+    {
+      "label": "12. Configure monitoring",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L157",
+      "id": "readme_12_configure_monitoring",
+      "community": 4,
+      "norm_label": "12. configure monitoring"
+    },
+    {
+      "label": "13. Cron Trigger",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L168",
+      "id": "readme_13_cron_trigger",
+      "community": 4,
+      "norm_label": "13. cron trigger"
+    },
+    {
+      "label": "Operations",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L174",
+      "id": "readme_operations",
+      "community": 4,
+      "norm_label": "operations"
+    },
+    {
+      "label": "API summary",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L185",
+      "id": "readme_api_summary",
+      "community": 4,
+      "norm_label": "api summary"
+    },
+    {
+      "label": "Upload knobs (header or query string)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L207",
+      "id": "readme_upload_knobs_header_or_query_string",
+      "community": 4,
+      "norm_label": "upload knobs (header or query string)"
+    },
+    {
+      "label": "License",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L225",
+      "id": "readme_license",
+      "community": 4,
+      "norm_label": "license"
+    },
+    {
+      "label": "TODOS.md",
+      "file_type": "document",
+      "source_file": "TODOS.md",
+      "source_location": "L1",
+      "id": "todos",
+      "community": 5,
+      "norm_label": "todos.md"
+    },
+    {
+      "label": "TODOS \u2014 freeshare.biz",
+      "file_type": "document",
+      "source_file": "TODOS.md",
+      "source_location": "L1",
+      "id": "todos_todos_freeshare_biz",
+      "community": 5,
+      "norm_label": "todos \u2014 freeshare.biz"
+    },
+    {
+      "label": "Scaling (revisit when traffic grows)",
+      "file_type": "document",
+      "source_file": "TODOS.md",
+      "source_location": "L5",
+      "id": "todos_scaling_revisit_when_traffic_grows",
+      "community": 5,
+      "norm_label": "scaling (revisit when traffic grows)"
+    },
+    {
+      "label": "Future features",
+      "file_type": "document",
+      "source_file": "TODOS.md",
+      "source_location": "L14",
+      "id": "todos_future_features",
+      "community": 5,
+      "norm_label": "future features"
+    },
+    {
+      "label": "Cleanup",
+      "file_type": "document",
+      "source_file": "TODOS.md",
+      "source_location": "L20",
+      "id": "todos_cleanup",
+      "community": 5,
+      "norm_label": "cleanup"
+    },
+    {
+      "label": "Design polish",
+      "file_type": "document",
+      "source_file": "TODOS.md",
+      "source_location": "L26",
+      "id": "todos_design_polish",
+      "community": 5,
+      "norm_label": "design polish"
+    },
+    {
+      "label": "Confirmed bugs (from review \u2014 fix before or shortly after launch)",
+      "file_type": "document",
+      "source_file": "TODOS.md",
+      "source_location": "L32",
+      "id": "todos_confirmed_bugs_from_review_fix_before_or_shortly_after_launch",
+      "community": 5,
+      "norm_label": "confirmed bugs (from review \u2014 fix before or shortly after launch)"
+    },
+    {
+      "label": "Tests (highest leverage \u2014 see test plan artifact)",
+      "file_type": "document",
+      "source_file": "TODOS.md",
+      "source_location": "L38",
+      "id": "todos_tests_highest_leverage_see_test_plan_artifact",
+      "community": 5,
+      "norm_label": "tests (highest leverage \u2014 see test plan artifact)"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".cursor/mcp.json",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "cursor_mcp",
+      "target": "cursor_mcp_mcp_server_code_review_graph"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".cursor/mcp.json",
+      "source_location": "L1",
+      "weight": 1.0,
+      "context": "command",
+      "source": "cursor_mcp_mcp_server_code_review_graph",
+      "target": "cursor_mcp_json_mcp_command_code_review_graph"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".mcp.json",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "mcp",
+      "target": "mcp_mcp_server_code_review_graph"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".mcp.json",
+      "source_location": "L1",
+      "weight": 1.0,
+      "context": "command",
+      "source": "mcp_mcp_server_code_review_graph",
+      "target": "mcp_json_mcp_command_code_review_graph"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".opencode.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "opencode",
+      "target": "opencode_mcpservers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".opencode.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "opencode_mcpservers",
+      "target": "opencode_mcpservers_code_review_graph",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".opencode.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "opencode_mcpservers_code_review_graph",
+      "target": "opencode_code_review_graph_args",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".opencode.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "opencode_mcpservers_code_review_graph",
+      "target": "opencode_code_review_graph_command",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".opencode.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "opencode_mcpservers_code_review_graph",
+      "target": "opencode_code_review_graph_env",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".opencode.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "opencode_mcpservers_code_review_graph",
+      "target": "opencode_code_review_graph_type",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package",
+      "target": "package_dependencies"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package",
+      "target": "package_description"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package",
+      "target": "package_devdependencies"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package",
+      "target": "package_name"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package",
+      "target": "package_private"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package",
+      "target": "package_scripts"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package",
+      "target": "package_type"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package",
+      "target": "package_version"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_db_create"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_db_migrate_local"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_db_migrate_remote"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_deploy"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_dev"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_tail"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_test"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_test_watch"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_typecheck"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_hono"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_cloudflare_vitest_pool_workers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_cloudflare_workers_types"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_typescript"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L24",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_vitest"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_wrangler"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/cron/backup.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "cron_backup",
+      "target": "cron_backup_runbackup"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/cron/backup.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "cron_backup",
+      "target": "cron_backup_tables"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/cron/backup.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "cron_backup",
+      "target": "src_index"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/cron/backup.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "cron_backup",
+      "target": "src_index_bindings"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "cron_backup_runbackup"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/cron/cleanup.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "cron_cleanup",
+      "target": "cron_cleanup_runcleanup"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/cron/cleanup.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "cron_cleanup",
+      "target": "src_index"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/cron/cleanup.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "cron_cleanup",
+      "target": "src_index_bindings"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/integration/cron.test.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "integration_cron_test",
+      "target": "cron_cleanup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/integration/cron.test.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "integration_cron_test",
+      "target": "cron_cleanup_runcleanup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "cron_cleanup_runcleanup"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L304",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "handlers_admin_ago"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "handlers_admin_ctx"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L317",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "handlers_admin_escapehtml"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L297",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "handlers_admin_formatbytes"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L177",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "handlers_admin_handleadmindashboard"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L145",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "handlers_admin_handleadminfiles"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L149",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "handlers_admin_handleadminforcedelete"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L26",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "handlers_admin_handleadminlogin"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L60",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "handlers_admin_handleadminlogout"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L168",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "handlers_admin_handleadminresolvereport"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L141",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "handlers_admin_handleadminstats"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "handlers_admin_isadminauthed"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L130",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "handlers_admin_loadopenreports"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L117",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "handlers_admin_loadrecentfiles"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L100",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "handlers_admin_loadstats"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L81",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "handlers_admin_recentfile"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L212",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "handlers_admin_renderdashboard"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L189",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "handlers_admin_renderlogin"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L93",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "handlers_admin_reportrow"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "handlers_admin_requireadmin"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L72",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "handlers_admin_statsrow"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "lib_cookies"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "lib_cookies_parsecookie"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "lib_crypto"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "lib_crypto_signunlocktoken"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "lib_crypto_verifyunlocktoken"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "lib_id"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "lib_id_lookslikeid"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "src_index"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin",
+      "target": "src_index_bindings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L178",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin_handleadmindashboard",
+      "target": "handlers_admin_isadminauthed"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "handlers_admin_isadminauthed",
+      "target": "lib_cookies_parsecookie"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "handlers_admin_isadminauthed",
+      "target": "lib_crypto_verifyunlocktoken"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin_requireadmin",
+      "target": "handlers_admin_isadminauthed"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "handlers_admin_requireadmin"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L46",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin_handleadminlogin",
+      "target": "handlers_admin_renderlogin"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "handlers_admin_handleadminlogin",
+      "target": "lib_crypto_signunlocktoken"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "handlers_admin_handleadminlogin"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "handlers_admin_handleadminlogout"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L182",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin_handleadmindashboard",
+      "target": "handlers_admin_loadstats"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L142",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin_handleadminstats",
+      "target": "handlers_admin_loadstats"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L183",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin_handleadmindashboard",
+      "target": "handlers_admin_loadrecentfiles"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L146",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin_handleadminfiles",
+      "target": "handlers_admin_loadrecentfiles"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L184",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin_handleadmindashboard",
+      "target": "handlers_admin_loadopenreports"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "handlers_admin_handleadminstats"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "handlers_admin_handleadminfiles"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L151",
+      "weight": 1.0,
+      "source": "handlers_admin_handleadminforcedelete",
+      "target": "lib_id_lookslikeid"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "handlers_admin_handleadminforcedelete"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "handlers_admin_handleadminresolvereport"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L186",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin_handleadmindashboard",
+      "target": "handlers_admin_renderdashboard"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L179",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin_handleadmindashboard",
+      "target": "handlers_admin_renderlogin"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "handlers_admin_handleadmindashboard"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/admin.ts",
+      "source_location": "L244",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_admin_renderdashboard",
+      "target": "handlers_admin_formatbytes"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/delete.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_delete",
+      "target": "handlers_delete_ctx"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/delete.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_delete",
+      "target": "handlers_delete_handleownerdelete"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/delete.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_delete",
+      "target": "lib_id"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/delete.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_delete",
+      "target": "lib_id_lookslikeid"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/delete.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_delete",
+      "target": "src_index"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/delete.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_delete",
+      "target": "src_index_bindings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/delete.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "handlers_delete_handleownerdelete",
+      "target": "lib_id_lookslikeid"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "handlers_delete_handleownerdelete"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L142",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "handlers_download_basecss"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "handlers_download_ctx"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L169",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "handlers_download_escapehtml"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L162",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "handlers_download_formatbytes"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L39",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "handlers_download_handledownload"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "handlers_download_handlelanding"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L115",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "handlers_download_renderlanding"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L96",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "handlers_download_rendernotfound"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L104",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "handlers_download_renderunlockprompt"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "handlers_download_userhasunlock"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L135",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "handlers_download_wrap"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "lib_cookies"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "lib_cookies_parsecookie"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "lib_crypto"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "lib_crypto_verifyunlocktoken"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "lib_db"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "lib_db_claimdownload"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "lib_db_filemeta"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "lib_db_getfilemeta"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "lib_db_markdeleted"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "lib_id"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "lib_id_lookslikeid"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "lib_ua"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "lib_ua_iscurlclient"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "src_index"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download",
+      "target": "src_index_bindings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L46",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download_handledownload",
+      "target": "handlers_download_userhasunlock"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L33",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download_handlelanding",
+      "target": "handlers_download_userhasunlock"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download_userhasunlock",
+      "target": "lib_cookies_parsecookie"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download_userhasunlock",
+      "target": "lib_crypto_verifyunlocktoken"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L36",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download_handlelanding",
+      "target": "handlers_download_renderlanding"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L27",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download_handlelanding",
+      "target": "handlers_download_rendernotfound"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L34",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download_handlelanding",
+      "target": "handlers_download_renderunlockprompt"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "handlers_download_handlelanding",
+      "target": "lib_db_getfilemeta"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "handlers_download_handlelanding",
+      "target": "lib_id_lookslikeid"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "handlers_download_handlelanding",
+      "target": "lib_ua_iscurlclient"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "handlers_download_handlelanding"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "handlers_download_handledownload",
+      "target": "lib_db_claimdownload"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "handlers_download_handledownload",
+      "target": "lib_db_getfilemeta"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "handlers_download_handledownload",
+      "target": "lib_id_lookslikeid"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L77",
+      "weight": 1.0,
+      "source": "handlers_download_handledownload",
+      "target": "lib_ua_iscurlclient"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "handlers_download_handledownload"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L97",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download_rendernotfound",
+      "target": "handlers_download_wrap"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L107",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download_renderunlockprompt",
+      "target": "handlers_download_escapehtml"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L107",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download_renderunlockprompt",
+      "target": "handlers_download_formatbytes"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L105",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download_renderunlockprompt",
+      "target": "handlers_download_wrap"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L123",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download_renderlanding",
+      "target": "handlers_download_escapehtml"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L116",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download_renderlanding",
+      "target": "handlers_download_formatbytes"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L122",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download_renderlanding",
+      "target": "handlers_download_wrap"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L139",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download_wrap",
+      "target": "handlers_download_basecss"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/download.ts",
+      "source_location": "L137",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_download_wrap",
+      "target": "handlers_download_escapehtml"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/report.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_report",
+      "target": "handlers_report_ctx"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/report.ts",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_report",
+      "target": "handlers_report_handlereport"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/report.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_report",
+      "target": "lib_db"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/report.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_report",
+      "target": "lib_db_getfilemeta"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/report.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_report",
+      "target": "lib_id"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/report.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_report",
+      "target": "lib_id_lookslikeid"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/report.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_report",
+      "target": "lib_ip"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/report.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_report",
+      "target": "lib_ip_getclientip"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/report.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_report",
+      "target": "lib_ip_haship"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/report.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_report",
+      "target": "src_index"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/report.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_report",
+      "target": "src_index_bindings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/report.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "handlers_report_handlereport",
+      "target": "lib_db_getfilemeta"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/report.ts",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "handlers_report_handlereport",
+      "target": "lib_id_lookslikeid"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/report.ts",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "handlers_report_handlereport",
+      "target": "lib_ip_getclientip"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/report.ts",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "handlers_report_handlereport",
+      "target": "lib_ip_haship"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "handlers_report_handlereport"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/unlock.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_unlock",
+      "target": "handlers_unlock_ctx"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/unlock.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_unlock",
+      "target": "handlers_unlock_extractpassword"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/unlock.ts",
+      "source_location": "L27",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_unlock",
+      "target": "handlers_unlock_handleunlock"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/unlock.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_unlock",
+      "target": "lib_crypto"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/unlock.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_unlock",
+      "target": "lib_crypto_signunlocktoken"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/unlock.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_unlock",
+      "target": "lib_crypto_verifypassword"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/unlock.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_unlock",
+      "target": "lib_id"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/unlock.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_unlock",
+      "target": "lib_id_lookslikeid"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/unlock.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_unlock",
+      "target": "src_index"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/unlock.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_unlock",
+      "target": "src_index_bindings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/unlock.ts",
+      "source_location": "L31",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_unlock_handleunlock",
+      "target": "handlers_unlock_extractpassword"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/unlock.ts",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "handlers_unlock_handleunlock",
+      "target": "lib_crypto_signunlocktoken"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/unlock.ts",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "handlers_unlock_handleunlock",
+      "target": "lib_crypto_verifypassword"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/unlock.ts",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "handlers_unlock_handleunlock",
+      "target": "lib_id_lookslikeid"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "handlers_unlock_handleunlock"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "handlers_upload_ctx"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "handlers_upload_handleupload"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "handlers_upload_isadmin"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_crypto"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_crypto_hashpassword"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_db"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_db_getstoragebytesbyip"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_db_gettotalstoragebytes"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_db_insertfile"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_id"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_id_generatefileid"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_id_generateownertoken"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_id_sanitizefilename"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_ip"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_ip_getclientip"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_ip_haship"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_knobs"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_knobs_getheaderorquery"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_knobs_knoberror"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_knobs_parseexpiryseconds"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_knobs_parsemaxdownloads"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_turnstile"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_turnstile_verifyturnstile"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_ua"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_ua_classifyua"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "lib_ua_iscurlclient"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "src_index"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload",
+      "target": "src_index_bindings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "handlers_upload_handleupload",
+      "target": "handlers_upload_isadmin"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "handlers_upload_handleupload",
+      "target": "lib_crypto_hashpassword"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L78",
+      "weight": 1.0,
+      "source": "handlers_upload_handleupload",
+      "target": "lib_db_getstoragebytesbyip"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L69",
+      "weight": 1.0,
+      "source": "handlers_upload_handleupload",
+      "target": "lib_db_gettotalstoragebytes"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L107",
+      "weight": 1.0,
+      "source": "handlers_upload_handleupload",
+      "target": "lib_db_insertfile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L87",
+      "weight": 1.0,
+      "source": "handlers_upload_handleupload",
+      "target": "lib_id_generatefileid"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L88",
+      "weight": 1.0,
+      "source": "handlers_upload_handleupload",
+      "target": "lib_id_generateownertoken"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "handlers_upload_handleupload",
+      "target": "lib_id_sanitizefilename"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "handlers_upload_handleupload",
+      "target": "lib_ip_getclientip"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L74",
+      "weight": 1.0,
+      "source": "handlers_upload_handleupload",
+      "target": "lib_ip_haship"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "handlers_upload_handleupload",
+      "target": "lib_knobs_getheaderorquery"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "handlers_upload_handleupload",
+      "target": "lib_knobs_parseexpiryseconds"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L55",
+      "weight": 1.0,
+      "source": "handlers_upload_handleupload",
+      "target": "lib_knobs_parsemaxdownloads"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "handlers_upload_handleupload",
+      "target": "lib_turnstile_verifyturnstile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L104",
+      "weight": 1.0,
+      "source": "handlers_upload_handleupload",
+      "target": "lib_ua_classifyua"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/handlers/upload.ts",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "handlers_upload_handleupload",
+      "target": "lib_ua_iscurlclient"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "handlers_upload_handleupload"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/db.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_db",
+      "target": "src_index"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L40",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "src_index_app"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "src_index_bindings"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "web_home"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "web_home_renderhomepage"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "web_legal"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "web_legal_renderdmca"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "web_legal_renderprivacy"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "web_legal_renderterms"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index",
+      "target": "web_static"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/db.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_db",
+      "target": "src_index_bindings"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/cookies.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_cookies",
+      "target": "lib_cookies_parsecookie"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_crypto",
+      "target": "lib_crypto_bytestohex"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L48",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_crypto",
+      "target": "lib_crypto_hashpassword"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_crypto",
+      "target": "lib_crypto_hextobytes"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L71",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_crypto",
+      "target": "lib_crypto_hmac"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_crypto",
+      "target": "lib_crypto_pbkdf2"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L87",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_crypto",
+      "target": "lib_crypto_signunlocktoken"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_crypto",
+      "target": "lib_crypto_timingsafestringequal"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L54",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_crypto",
+      "target": "lib_crypto_verifypassword"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L98",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_crypto",
+      "target": "lib_crypto_verifyunlocktoken"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/crypto.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_crypto_test",
+      "target": "lib_crypto"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L51",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_crypto_hashpassword",
+      "target": "lib_crypto_bytestohex"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L84",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_crypto_hmac",
+      "target": "lib_crypto_bytestohex"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L62",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_crypto_verifypassword",
+      "target": "lib_crypto_bytestohex"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L59",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_crypto_verifypassword",
+      "target": "lib_crypto_hextobytes"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L62",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_crypto_verifypassword",
+      "target": "lib_crypto_timingsafestringequal"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L110",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_crypto_verifyunlocktoken",
+      "target": "lib_crypto_timingsafestringequal"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L50",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_crypto_hashpassword",
+      "target": "lib_crypto_pbkdf2"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L61",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_crypto_verifypassword",
+      "target": "lib_crypto_pbkdf2"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/crypto.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_crypto_test",
+      "target": "lib_crypto_hashpassword"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/crypto.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_crypto_test",
+      "target": "lib_crypto_verifypassword"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L94",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_crypto_signunlocktoken",
+      "target": "lib_crypto_hmac"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/crypto.ts",
+      "source_location": "L109",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_crypto_verifyunlocktoken",
+      "target": "lib_crypto_hmac"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/crypto.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_crypto_test",
+      "target": "lib_crypto_signunlocktoken"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/crypto.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_crypto_test",
+      "target": "lib_crypto_verifyunlocktoken"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/integration/cron.test.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "integration_cron_test",
+      "target": "lib_db",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/integration/lifecycle.test.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "integration_lifecycle_test",
+      "target": "lib_db",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/db.ts",
+      "source_location": "L43",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_db",
+      "target": "lib_db_claimdownload"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/db.ts",
+      "source_location": "L31",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_db",
+      "target": "lib_db_downloadclaim"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/db.ts",
+      "source_location": "L57",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_db",
+      "target": "lib_db_filemeta"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/db.ts",
+      "source_location": "L67",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_db",
+      "target": "lib_db_getfilemeta"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/db.ts",
+      "source_location": "L84",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_db",
+      "target": "lib_db_getstoragebytesbyip"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/db.ts",
+      "source_location": "L77",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_db",
+      "target": "lib_db_gettotalstoragebytes"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/db.ts",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_db",
+      "target": "lib_db_insertfile"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/db.ts",
+      "source_location": "L97",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_db",
+      "target": "lib_db_markdeleted"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/db.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_db",
+      "target": "lib_db_newfilerow"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/integration/cron.test.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "integration_cron_test",
+      "target": "lib_db_insertfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/integration/cron.test.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "integration_cron_test_seed",
+      "target": "lib_db_insertfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/integration/lifecycle.test.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "integration_lifecycle_test",
+      "target": "lib_db_insertfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/integration/lifecycle.test.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "integration_lifecycle_test",
+      "target": "lib_db_claimdownload",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/id.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_id",
+      "target": "lib_id_generatefileid"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/id.ts",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_id",
+      "target": "lib_id_generateownertoken"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/id.ts",
+      "source_location": "L32",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_id",
+      "target": "lib_id_isreservedfilename"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/id.ts",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_id",
+      "target": "lib_id_lookslikeid"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/id.ts",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_id",
+      "target": "lib_id_reserved_filenames"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/id.ts",
+      "source_location": "L36",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_id",
+      "target": "lib_id_sanitizefilename"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/id.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_id_test",
+      "target": "lib_id"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/id.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_id_test",
+      "target": "lib_id_generatefileid"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/id.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_id_test",
+      "target": "lib_id_generateownertoken"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/id.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_id_test",
+      "target": "lib_id_lookslikeid"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/id.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_id_test",
+      "target": "lib_id_isreservedfilename"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/id.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_id_test",
+      "target": "lib_id_sanitizefilename"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ip.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_ip",
+      "target": "lib_ip_getclientip"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ip.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_ip",
+      "target": "lib_ip_haship"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/ip.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_ip_test",
+      "target": "lib_ip"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/ip.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_ip_test",
+      "target": "lib_ip_getclientip"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/ip.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_ip_test",
+      "target": "lib_ip_haship"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/knobs.ts",
+      "source_location": "L41",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_knobs",
+      "target": "lib_knobs_getheaderorquery"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/knobs.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_knobs",
+      "target": "lib_knobs_knoberror"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/knobs.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_knobs",
+      "target": "lib_knobs_parseexpiryseconds"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/knobs.ts",
+      "source_location": "L24",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_knobs",
+      "target": "lib_knobs_parsemaxdownloads"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/knobs.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_knobs_test",
+      "target": "lib_knobs"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/knobs.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_knobs_test",
+      "target": "lib_knobs_knoberror"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/knobs.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_knobs_test",
+      "target": "lib_knobs_parseexpiryseconds"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/knobs.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_knobs_test",
+      "target": "lib_knobs_parsemaxdownloads"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/turnstile.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_turnstile",
+      "target": "lib_turnstile_verifyturnstile"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ua.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_ua",
+      "target": "lib_ua_classifyua"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ua.ts",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_ua",
+      "target": "lib_ua_iscurlclient"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ua.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_ua",
+      "target": "lib_ua_uaclass"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/ua.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_ua_test",
+      "target": "lib_ua"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ua.ts",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_ua_iscurlclient",
+      "target": "lib_ua_classifyua"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/ua.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_ua_test",
+      "target": "lib_ua_classifyua"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/ua.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_ua_test",
+      "target": "lib_ua_iscurlclient"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/web/home.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "web_home",
+      "target": "web_home_renderhomepage"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/web/legal.ts",
+      "source_location": "L102",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "web_legal",
+      "target": "web_legal_renderdmca"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/web/legal.ts",
+      "source_location": "L67",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "web_legal",
+      "target": "web_legal_renderprivacy"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/web/legal.ts",
+      "source_location": "L27",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "web_legal",
+      "target": "web_legal_renderterms"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/web/legal.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "web_legal",
+      "target": "web_legal_wrap"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/web/legal.ts",
+      "source_location": "L103",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "web_legal_renderdmca",
+      "target": "web_legal_wrap"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/web/legal.ts",
+      "source_location": "L68",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "web_legal_renderprivacy",
+      "target": "web_legal_wrap"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/web/legal.ts",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "web_legal_renderterms",
+      "target": "web_legal_wrap"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/integration/cron.test.ts",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "integration_cron_test",
+      "target": "integration_cron_test_isdeleted",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/integration/cron.test.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "integration_cron_test",
+      "target": "integration_cron_test_seed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/integration/lifecycle.test.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "integration_lifecycle_test",
+      "target": "integration_lifecycle_test_curl",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/integration/lifecycle.test.ts",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "integration_lifecycle_test",
+      "target": "integration_lifecycle_test_downloadsused",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/integration/lifecycle.test.ts",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "integration_lifecycle_test",
+      "target": "integration_lifecycle_test_start",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/integration/lifecycle.test.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "integration_lifecycle_test",
+      "target": "integration_lifecycle_test_upload",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tsconfig",
+      "target": "tsconfig_compileroptions"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tsconfig",
+      "target": "tsconfig_include"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_esmoduleinterop"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_isolatedmodules"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_jsx"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_jsximportsource"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_lib"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_module"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_moduleresolution"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_noemit"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_nouncheckedindexedaccess"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_resolvejsonmodule"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_skiplibcheck"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_strict"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_target"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tsconfig_compileroptions",
+      "target": "tsconfig_compileroptions_types"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "agents",
+      "target": "agents_mcp_tools_code_review_graph",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "agents_mcp_tools_code_review_graph",
+      "target": "agents_key_tools",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "agents_mcp_tools_code_review_graph",
+      "target": "agents_when_to_use_graph_tools_first",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "agents_mcp_tools_code_review_graph",
+      "target": "agents_workflow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "claude",
+      "target": "claude_mcp_tools_code_review_graph",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "claude_mcp_tools_code_review_graph",
+      "target": "claude_key_tools",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "claude_mcp_tools_code_review_graph",
+      "target": "claude_when_to_use_graph_tools_first",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "claude_mcp_tools_code_review_graph",
+      "target": "claude_workflow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GEMINI.md",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "gemini",
+      "target": "gemini_mcp_tools_code_review_graph",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GEMINI.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "gemini_mcp_tools_code_review_graph",
+      "target": "gemini_key_tools",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GEMINI.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "gemini_mcp_tools_code_review_graph",
+      "target": "gemini_when_to_use_graph_tools_first",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GEMINI.md",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "gemini_mcp_tools_code_review_graph",
+      "target": "gemini_workflow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L238",
+      "weight": 1.0,
+      "source": "plan",
+      "target": "plan_autoplan_review_freeshare_biz",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "plan",
+      "target": "plan_openshare_v2_freeshare_biz"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L102",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "plan_openshare_v2_freeshare_biz",
+      "target": "plan_api_surface"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L51",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "plan_openshare_v2_freeshare_biz",
+      "target": "plan_architecture"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L190",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "plan_openshare_v2_freeshare_biz",
+      "target": "plan_cost_projection_monthly_light_traffic"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "plan_openshare_v2_freeshare_biz",
+      "target": "plan_critical_constraint_workers_request_body_size"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L125",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "plan_openshare_v2_freeshare_biz",
+      "target": "plan_critical_implementation_details"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L69",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "plan_openshare_v2_freeshare_biz",
+      "target": "plan_data_model_d1"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "plan_openshare_v2_freeshare_biz",
+      "target": "plan_goals"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L207",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "plan_openshare_v2_freeshare_biz",
+      "target": "plan_open_decisions_answer_before_phase_1"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L216",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "plan_openshare_v2_freeshare_biz",
+      "target": "plan_operations_abuse_legal_non_optional_for_public_launch"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L225",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "plan_openshare_v2_freeshare_biz",
+      "target": "plan_out_of_scope_v1"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L175",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "plan_openshare_v2_freeshare_biz",
+      "target": "plan_phased_build"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "plan_openshare_v2_freeshare_biz",
+      "target": "plan_stack_locked"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L287",
+      "weight": 1.0,
+      "source": "plan_autoplan_review_freeshare_biz",
+      "target": "plan_ceo_review_strategy_scope_selective_expansion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L389",
+      "weight": 1.0,
+      "source": "plan_autoplan_review_freeshare_biz",
+      "target": "plan_completion_summary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L245",
+      "weight": 1.0,
+      "source": "plan_autoplan_review_freeshare_biz",
+      "target": "plan_decision_audit_trail",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L322",
+      "weight": 1.0,
+      "source": "plan_autoplan_review_freeshare_biz",
+      "target": "plan_design_review_7_dimensions_web_home_ts_landing_admin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L336",
+      "weight": 1.0,
+      "source": "plan_autoplan_review_freeshare_biz",
+      "target": "plan_eng_review_architecture",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L365",
+      "weight": 1.0,
+      "source": "plan_autoplan_review_freeshare_biz",
+      "target": "plan_eng_review_confirmed_bugs_auto_decided_to_fix_in_blast_radius_1_file_each",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L403",
+      "weight": 1.0,
+      "source": "plan_autoplan_review_freeshare_biz",
+      "target": "plan_gstack_review_report",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L380",
+      "weight": 1.0,
+      "source": "plan_autoplan_review_freeshare_biz",
+      "target": "plan_known_limitations_operator_accepted_premises_documented_not_fixed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L278",
+      "weight": 1.0,
+      "source": "plan_autoplan_review_freeshare_biz",
+      "target": "plan_not_in_scope_deferred_write_to_todos_md",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PLAN.md",
+      "source_location": "L261",
+      "weight": 1.0,
+      "source": "plan_autoplan_review_freeshare_biz",
+      "target": "plan_what_already_exists_sub_problem_shipped_code",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme",
+      "target": "readme_freeshare"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L185",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_freeshare",
+      "target": "readme_api_summary"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L225",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_freeshare",
+      "target": "readme_license"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L35",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_freeshare",
+      "target": "readme_local_development"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L174",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_freeshare",
+      "target": "readme_operations"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L49",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_freeshare",
+      "target": "readme_production_deployment_cloudflare_setup_checklist"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_freeshare",
+      "target": "readme_repo_layout"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L135",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_production_deployment_cloudflare_setup_checklist",
+      "target": "readme_10_configure_email_routing_for_abuse"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L145",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_production_deployment_cloudflare_setup_checklist",
+      "target": "readme_11_configure_rate_limiting"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L157",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_production_deployment_cloudflare_setup_checklist",
+      "target": "readme_12_configure_monitoring"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L168",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_production_deployment_cloudflare_setup_checklist",
+      "target": "readme_13_cron_trigger"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L53",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_production_deployment_cloudflare_setup_checklist",
+      "target": "readme_1_cloudflare_account_wrangler_cli"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L60",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_production_deployment_cloudflare_setup_checklist",
+      "target": "readme_2_register_the_domain"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L64",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_production_deployment_cloudflare_setup_checklist",
+      "target": "readme_3_create_r2_bucket"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L72",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_production_deployment_cloudflare_setup_checklist",
+      "target": "readme_4_create_d1_database"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L81",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_production_deployment_cloudflare_setup_checklist",
+      "target": "readme_5_configure_secrets"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L96",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_production_deployment_cloudflare_setup_checklist",
+      "target": "readme_6_configure_custom_domain_route"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L105",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_production_deployment_cloudflare_setup_checklist",
+      "target": "readme_7_deploy"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L113",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_production_deployment_cloudflare_setup_checklist",
+      "target": "readme_8_enable_turnstile_captcha_for_web_uploads"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L129",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_production_deployment_cloudflare_setup_checklist",
+      "target": "readme_9_enable_csam_scanning"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L207",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_api_summary",
+      "target": "readme_upload_knobs_header_or_query_string"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "TODOS.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "todos",
+      "target": "todos_todos_freeshare_biz",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "TODOS.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "todos_todos_freeshare_biz",
+      "target": "todos_cleanup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "TODOS.md",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "todos_todos_freeshare_biz",
+      "target": "todos_confirmed_bugs_from_review_fix_before_or_shortly_after_launch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "TODOS.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "todos_todos_freeshare_biz",
+      "target": "todos_design_polish",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "TODOS.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "todos_todos_freeshare_biz",
+      "target": "todos_future_features",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "TODOS.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "todos_todos_freeshare_biz",
+      "target": "todos_scaling_revisit_when_traffic_grows",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "TODOS.md",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "todos_todos_freeshare_biz",
+      "target": "todos_tests_highest_leverage_see_test_plan_artifact",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "8a0a9c750aeb86773384e1fdb2db8742431383ee"
+}

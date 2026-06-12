@@ -1,0 +1,207 @@
+{
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\migrations\\0001_init.sql": {
+    "mtime": 1780472876.0489695,
+    "ast_hash": "99c3e8769e86cbd52a5616b76727f36a",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\package.json": {
+    "mtime": 1780473996.068071,
+    "ast_hash": "83c131ee014d94bc5552a1cc64592b9e",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\src\\cron\\backup.ts": {
+    "mtime": 1778848159.6246643,
+    "ast_hash": "edf5cb38fb6a2cad1162e39fe824230f",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\src\\cron\\cleanup.ts": {
+    "mtime": 1778844665.6769667,
+    "ast_hash": "1302ec57c66d4fb91a330debcae8cb6f",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\src\\handlers\\admin.ts": {
+    "mtime": 1778845704.5097046,
+    "ast_hash": "d0d9f68fd5670fda811a9f3b16fb8239",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\src\\handlers\\delete.ts": {
+    "mtime": 1778844673.2440464,
+    "ast_hash": "9087ab10381b7ffc3f0f22a07e1a2d40",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\src\\handlers\\download.ts": {
+    "mtime": 1780472868.0297427,
+    "ast_hash": "e20154c4269824ce1436131b031217b0",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\src\\handlers\\report.ts": {
+    "mtime": 1778844938.1357546,
+    "ast_hash": "a2b1f15e7b860ba052d71c877d2ab94a",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\src\\handlers\\unlock.ts": {
+    "mtime": 1778845699.0630968,
+    "ast_hash": "727e603e566f26f0edab0ec21c74772e",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\src\\handlers\\upload.ts": {
+    "mtime": 1778848174.23691,
+    "ast_hash": "228709debd72c319df6af9d59a7464e3",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\src\\index.ts": {
+    "mtime": 1780472926.761032,
+    "ast_hash": "23e16b6fd665cab26bb3b6560c2181c5",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\src\\lib\\cookies.ts": {
+    "mtime": 1778844995.0244503,
+    "ast_hash": "157995d1aac26ca545f17bc63a4ac503",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\src\\lib\\crypto.ts": {
+    "mtime": 1778845006.064852,
+    "ast_hash": "680d3786b7840c2748885ddf215f087f",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\src\\lib\\db.ts": {
+    "mtime": 1778848164.1382966,
+    "ast_hash": "d97ebb691e355ed9a6850ebaa5d62893",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\src\\lib\\id.ts": {
+    "mtime": 1778840979.7212875,
+    "ast_hash": "f17d1289f9150da2632b7c11be0de748",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\src\\lib\\ip.ts": {
+    "mtime": 1778840894.8739195,
+    "ast_hash": "af958354135bd67cafe525d80c323b54",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\src\\lib\\knobs.ts": {
+    "mtime": 1778844714.9527423,
+    "ast_hash": "491c4b08bca11a35915f00ad6a62d719",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\src\\lib\\turnstile.ts": {
+    "mtime": 1778845127.5411499,
+    "ast_hash": "ea142abe0b72224cfbd093e377ba451d",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\src\\lib\\ua.ts": {
+    "mtime": 1778840891.383435,
+    "ast_hash": "bf9188b612f35405463dc09c75d33de1",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\src\\web\\home.ts": {
+    "mtime": 1780472918.3565407,
+    "ast_hash": "907b835dd480986945accd91cefab39a",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\src\\web\\legal.ts": {
+    "mtime": 1780475309.9567013,
+    "ast_hash": "551df9c3be297bfa77a7c085cad45abb",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\src\\web\\static.ts": {
+    "mtime": 1778848152.700557,
+    "ast_hash": "e4c11da284b67e0726dee42621a50d79",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\tests\\crypto.test.ts": {
+    "mtime": 1778848240.495908,
+    "ast_hash": "39d82d14d08db399fbf2893f65abcf0e",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\tests\\id.test.ts": {
+    "mtime": 1778848227.5517068,
+    "ast_hash": "14bdee2239b3639f0ab1dbd5f66b45a8",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\tests\\ip.test.ts": {
+    "mtime": 1778848251.1072457,
+    "ast_hash": "33cb0d2091a2f63438e16fb0378ac2ac",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\tests\\knobs.test.ts": {
+    "mtime": 1778848216.12732,
+    "ast_hash": "c215b38f3d573ce15725380931881fc8",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\tests\\ua.test.ts": {
+    "mtime": 1778848245.5456038,
+    "ast_hash": "acdb4f96bcbba898e7f1ad76d0a3518f",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\tsconfig.json": {
+    "mtime": 1778829845.8674474,
+    "ast_hash": "2e749de53050df887f8ebe6188a2ce45",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\vitest.config.ts": {
+    "mtime": 1780474309.0559483,
+    "ast_hash": "ba3b4c8a78236855553ac25bd8ec1950",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\PLAN.md": {
+    "mtime": 1780474461.9302466,
+    "ast_hash": "dd085a31c731ec984b0a9724e4001f80",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\README.md": {
+    "mtime": 1778847797.1062198,
+    "ast_hash": "61b959be30827345e17878c22c14cbb6",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\.cursor\\mcp.json": {
+    "mtime": 1780418660.079721,
+    "ast_hash": "fee0ca6e239dae71a72768e97bfbcfa5",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\.mcp.json": {
+    "mtime": 1780418660.065295,
+    "ast_hash": "fee0ca6e239dae71a72768e97bfbcfa5",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\.opencode.json": {
+    "mtime": 1780418660.0898466,
+    "ast_hash": "8bd1994c037ddbf50d06f60cf3058c95",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\tests\\integration\\apply-migrations.ts": {
+    "mtime": 1780474129.2266533,
+    "ast_hash": "77866b1fca6667075f2eeb0e7059ba55",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\tests\\integration\\cron.test.ts": {
+    "mtime": 1780474392.434403,
+    "ast_hash": "9b9f43de73327c570f4f0c84ebc14d2f",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\tests\\integration\\lifecycle.test.ts": {
+    "mtime": 1780474341.551233,
+    "ast_hash": "580ce16ffba71c7a75348dceaf7844b7",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\AGENTS.md": {
+    "mtime": 1780418662.3232927,
+    "ast_hash": "f0c147986e95d13713104ff4dd18e655",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\CLAUDE.md": {
+    "mtime": 1780418662.3232927,
+    "ast_hash": "f0c147986e95d13713104ff4dd18e655",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\GEMINI.md": {
+    "mtime": 1780418662.3308096,
+    "ast_hash": "f0c147986e95d13713104ff4dd18e655",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Lenovo1\\Documents\\GitHub\\OpenShare-v2\\TODOS.md": {
+    "mtime": 1780474450.1790638,
+    "ast_hash": "23c91ac634d5b6a2acf192d0a18d8a0e",
+    "semantic_hash": ""
+  }
+}
