@@ -18,7 +18,7 @@ import { runCleanup } from './cron/cleanup';
 import { runBackup } from './cron/backup';
 import { renderHomePage } from './web/home';
 import { renderTerms, renderPrivacy, renderDmca } from './web/legal';
-import { ROBOTS_TXT, FAVICON_SVG } from './web/static';
+import { ROBOTS_TXT, FAVICON_SVG, QRCODE_JS } from './web/static';
 
 export type Bindings = {
   BUCKET: R2Bucket;
@@ -46,6 +46,9 @@ app.get('/favicon.svg', (c) => new Response(FAVICON_SVG, {
 }));
 app.get('/favicon.ico', (c) => new Response(FAVICON_SVG, {
   headers: { 'Content-Type': 'image/svg+xml', 'Cache-Control': 'public, max-age=86400' },
+}));
+app.get('/qr.js', (c) => new Response(QRCODE_JS, {
+  headers: { 'Content-Type': 'application/javascript; charset=utf-8', 'Cache-Control': 'public, max-age=604800, immutable' },
 }));
 
 app.get('/healthz', async (c) => {

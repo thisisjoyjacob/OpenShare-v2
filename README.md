@@ -1,4 +1,4 @@
-# freeshare
+# freeshare.biz
 
 Temporary file sharing on the Cloudflare edge. Curl-friendly. Zero servers.
 
@@ -7,7 +7,7 @@ $ curl https://freeshare.biz -T report.pdf
 https://freeshare.biz/aB3kZ9pXq2Lm
 ```
 
-- **500 MB** per file, default expiry **1 day** (max 14d)
+- **95 MB** per file (Cloudflare zone plan limit), default expiry **1 day** (max 14d)
 - **One-shot download** by default; configurable up to 1000
 - **Password protection**, **custom expiry**, **owner delete** — all optional
 - **Public** at `freeshare.biz`. No accounts.
@@ -185,7 +185,7 @@ Already configured in `wrangler.toml` (`crons = ["*/5 * * * *"]`). The cleanup w
 ## API summary
 
 ```
-PUT /:filename                       upload (curl + web), max 500MB
+PUT /:filename                       upload (curl + web), max 95MB
 GET /:id                             landing (HTML for browser, plain text for curl)
 GET /:id/raw                         download (atomic decrement)
 POST /:id/unlock                     submit password → sets cookie
@@ -202,7 +202,17 @@ POST /admin/reports/:id/resolve      close a report
 
 GET /healthz                         { ok }
 GET /legal/{terms,privacy,dmca}
+GET /qr.js                           vendored client-side QR encoder (see below)
 ```
+
+### QR code
+
+Both the upload success screen and the file landing page render a QR code
+(client-side, via `/qr.js`) that encodes the **landing page URL** — never the
+raw `/raw` download URL. Scanning opens the same page a browser would; the
+scanner still has to tap "download" to actually claim the file. This keeps
+one-shot credits from being burned by link-preview bots or automated
+scanners that fetch a URL before a human sees it.
 
 ### Upload knobs (header or query string)
 

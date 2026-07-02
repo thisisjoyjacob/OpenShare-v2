@@ -67,10 +67,14 @@ header p{margin:0;color:var(--muted);font-size:13px;font-family:var(--mono)}
 .success .copy.copied{background:var(--success);color:var(--accent-ink);border-color:var(--success)}
 .error{display:none;margin-top:16px;padding:11px 14px;border-radius:var(--radius);font-size:14px;color:var(--error);border:1px solid color-mix(in srgb,var(--error) 40%,transparent);background:color-mix(in srgb,var(--error) 12%,transparent)}
 .error.show{display:block}
+.qr-wrap{display:inline-block;background:#fff;padding:10px;border-radius:var(--radius);border:1px solid var(--border);line-height:0}
+.qr-wrap svg{display:block;width:132px;height:132px}
+.qr-hint{margin-top:8px;color:var(--muted);font-size:12px;font-family:var(--mono)}
 .curl-info{margin-top:32px;padding:16px;background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:var(--radius);font-size:13px;color:var(--muted);font-family:var(--mono)}
 .curl-info code{display:block;background:var(--bg);padding:10px 12px;border-radius:var(--radius);color:var(--ink);margin-top:8px;overflow-x:auto;white-space:nowrap}
 </style>
 ${turnstileScript}
+<script src="/qr.js"></script>
 </head>
 <body>
 <main>
@@ -139,6 +143,11 @@ ${turnstileScript}
         <input type="text" id="successUrl" readonly>
         <button class="copy" data-target="successUrl">copy</button>
       </div>
+    </div>
+    <div class="field">
+      <label>qr code</label>
+      <div class="qr-wrap" id="qrWrap"></div>
+      <p class="qr-hint">scan with a phone camera to open the share link</p>
     </div>
     <div class="field">
       <label>curl command</label>
@@ -295,9 +304,21 @@ ${turnstileScript}
     document.getElementById('successUrl').value = data.url;
     document.getElementById('successCurl').value = 'curl -O ' + data.url + '/raw';
     document.getElementById('successDelete').value = 'curl -X DELETE -H "X-Owner-Token: ' + data.owner_token + '" ' + data.url;
+    renderQr('qrWrap', data.url);
     form.style.display = 'none';
     progress.classList.remove('show');
     success.classList.add('show');
+  }
+
+  // Renders a QR code pointing at the landing page (not the raw download),
+  // so scanning never silently burns a one-shot download credit.
+  function renderQr(elId, text){
+    var el = document.getElementById(elId);
+    if(!el || typeof qrcode !== 'function') return;
+    var qr = qrcode(0, 'M');
+    qr.addData(text);
+    qr.make();
+    el.innerHTML = qr.createSvgTag({ cellSize: 4, margin: 0 });
   }
 
   Array.prototype.forEach.call(document.querySelectorAll('.copy'), function(btn){

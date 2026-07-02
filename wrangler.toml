@@ -5,9 +5,13 @@ compatibility_flags = ["nodejs_compat"]
 
 [vars]
 BASE_URL = "https://freeshare.biz"
-# Option A: cap at 500MB to stay within Workers single-request body limit.
-# See PLAN.md "Critical constraint: Workers request body size".
-MAX_UPLOAD_BYTES = "524288000"
+# Cloudflare's edge enforces a per-zone "Maximum Upload Size" ahead of the
+# Worker; Free/Pro plans cap this at 100MB regardless of MAX_UPLOAD_BYTES
+# (confirmed in prod: 150MB upload returned a raw Cloudflare 413, never
+# reaching the Worker). Capped at 95MB for headroom. Raise back toward
+# 500MB only after upgrading the zone to Business+ (which allows configuring
+# a higher Maximum Upload Size) — see PLAN.md "Critical constraint".
+MAX_UPLOAD_BYTES = "99614720"
 DEFAULT_EXPIRY_SECONDS = "86400"      # 1 day
 MAX_EXPIRY_SECONDS = "1209600"        # 14 days
 DEFAULT_MAX_DOWNLOADS = "1"

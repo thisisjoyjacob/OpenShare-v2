@@ -24,7 +24,7 @@ Deferred items from /autoplan review (2026-06-03, commit 6d8e139). Not launch-bl
       rewrite cleanly.
 
 ## Design polish
-- [ ] **Upload cancel** — no way to abort an in-flight 500MB upload (`web/home.ts`). Add an
+- [ ] **Upload cancel** — no way to abort an in-flight upload (`web/home.ts`). Add an
       abort button wired to `xhr.abort()`.
 - [ ] **A11y** — copy buttons lack `aria-label`; add `:focus-visible` styling on interactive
       elements in `web/home.ts` and landing/admin pages.
@@ -33,7 +33,8 @@ Deferred items from /autoplan review (2026-06-03, commit 6d8e139). Not launch-bl
 - [ ] `download.ts:88` Content-Disposition encodes spaces into the saved filename. Use
       `filename*=UTF-8''<encoded>`.
 - [ ] Add index `idx_files_ip on files(upload_ip_hash) where deleted_at is null` (per-upload scan).
-- [ ] De-duplicate the 500MB limit: inject `MAX_UPLOAD_BYTES` into `web/home.ts` template.
+- [x] De-duplicate the upload limit: `web/home.ts` already derives `maxMb`/`MAX_BYTES` from the
+      `MAX_UPLOAD_BYTES` param passed in from `index.ts`; nothing hardcoded left to fix.
 
 ## Tests (highest leverage — see test plan artifact)
 - [x] Added `@cloudflare/vitest-pool-workers` (2026-06-03). Integration suite covers:

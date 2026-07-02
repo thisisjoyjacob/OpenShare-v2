@@ -1,4 +1,6 @@
-// Static endpoints: robots.txt, favicon. Inlined to avoid an asset binding.
+// Static endpoints: robots.txt, favicon, QR library. Inlined to avoid an asset binding.
+
+export { QRCODE_JS } from './qrcode-lib';
 
 export const ROBOTS_TXT = `User-agent: *
 Disallow: /

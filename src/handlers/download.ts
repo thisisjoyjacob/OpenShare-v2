@@ -126,6 +126,7 @@ function renderLanding(baseUrl: string, id: string, meta: FileMeta): string {
     : `${meta.max_downloads - meta.downloads_used} of ${meta.max_downloads}`;
   const oneShot = meta.max_downloads === 1;
   const dl = `${baseUrl}/${id}/raw`;
+  const pageUrl = `${baseUrl}/${id}`;
   return wrap(`${meta.original_name} · freeshare`, `
     <h1>${escapeHtml(meta.original_name)}</h1>
     ${oneShot ? '<p style="margin:0 0 16px"><span class="expire-pill">one-shot · downloads once, then gone</span></p>' : ''}
@@ -136,17 +137,29 @@ function renderLanding(baseUrl: string, id: string, meta: FileMeta): string {
     </dl>
     <p><a class="btn" href="${dl}">download</a></p>
     <p class="cli">or in a terminal: <code>curl -O ${dl}</code></p>
+    <div class="qr-wrap" id="qrWrap"></div>
+    <p class="qr-hint">scan to open this page on another device</p>
     <footer><a href="/">freeshare.biz</a></footer>
-  `);
+  `, `<script src="/qr.js"></script>
+<script>
+(function(){
+  var el = document.getElementById('qrWrap');
+  if(!el || typeof qrcode !== 'function') return;
+  var qr = qrcode(0, 'M');
+  qr.addData(${JSON.stringify(pageUrl)});
+  qr.make();
+  el.innerHTML = qr.createSvgTag({ cellSize: 4, margin: 0 });
+})();
+</script>`);
 }
 
-function wrap(title: string, body: string): string {
+function wrap(title: string, body: string, extraBodyScript: string = ''): string {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <title>${escapeHtml(title)}</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 ${FONT_LINKS}
-<style>${baseCSS()}</style></head><body><main>${body}</main></body></html>`;
+<style>${baseCSS()}</style></head><body><main>${body}</main>${extraBodyScript}</body></html>`;
 }
 
 // Page-specific layout on top of the shared theme. See DESIGN.md.
@@ -161,7 +174,10 @@ dl.meta dd.accent{color:var(--accent-text)}
 .btn{padding:11px 22px;font-size:15px}
 .cli{color:var(--muted);font-family:var(--mono);font-size:13px}
 form{display:flex;gap:8px;margin:18px 0}
-form input{flex:1}`;
+form input{flex:1}
+.qr-wrap{display:inline-block;background:#fff;padding:10px;border-radius:var(--radius);border:1px solid var(--border);line-height:0;margin-top:20px}
+.qr-wrap svg{display:block;width:132px;height:132px}
+.qr-hint{margin-top:8px;color:var(--muted);font-size:12px;font-family:var(--mono)}`;
 }
 
 function formatBytes(n: number): string {

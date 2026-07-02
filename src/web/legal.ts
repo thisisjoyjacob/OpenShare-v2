@@ -51,7 +51,7 @@ export function renderTerms(): string {
 
 <h2>3. Limits</h2>
 <ul>
-  <li>Maximum file size: 500 MB.</li>
+  <li>Maximum file size: 95 MB.</li>
   <li>Maximum retention: 14 days.</li>
   <li>Rate limits apply per IP address.</li>
 </ul>

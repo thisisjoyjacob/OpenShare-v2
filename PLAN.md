@@ -47,6 +47,8 @@ Cloudflare Workers caps single-request body size well below 10GB. That breaks `c
 
 **Default recommendation: Option A for launch, add Option B after v1 if demand exists.** A 500MB cap is honest and lets us ship in a week.
 
+> **Update (2026-07-02):** Option A's 500MB assumed a Workers request-body limit, but production testing showed the real ceiling is Cloudflare's per-zone **"Maximum Upload Size"**, enforced at the edge *before* the Worker runs — 100MB on Free/Pro, configurable higher only on Business+. A 150MB upload against the live Free-plan zone returned a raw Cloudflare 413, confirming this. `MAX_UPLOAD_BYTES` was lowered to 95MB (`wrangler.toml`) to match reality and avoid users hitting an unstyled Cloudflare error page. Revisit only if the zone is upgraded to Business+.
+
 ---
 
 ## Architecture
